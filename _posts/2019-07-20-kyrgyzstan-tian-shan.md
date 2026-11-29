@@ -1,7 +1,7 @@
 ---
 layout:   post
-title:    Tian Shan Mountains in Kyrgyzstan in photography
-description: Photos of the Tian Shan Mountains in Kyrgyzstan. The Tian Shan, which means Mountains of Heaven, is one of the highest mountain ranges in the world.
+title:    "Tian Shan expedition: two weeks in the mountains of Kyrgyzstan"
+description: "A two-week trekking expedition in the Tian Shan, Kyrgyzstan: the Ak-Suu valley, the Ontor Glacier, the Aylanysh Pass, the Boz-Uchuk lakes, and storms over Issyk-Kul."
 date:     2019-07-20 12:00:00 +0000
 image:    /img/previews/kyrgyzstan-tian-shan-2019.webp
 redirect_from:
@@ -10,20 +10,79 @@ redirect_from:
 - /web/Nigérie_1_-_víza
 - /web/Jak_sehnat_ubytování_v_Nizozemsku
 ---
-The Tian Shan is a mountain range in Central Asia. Where are the Tian Shan Mountains located? The main part is in Kyrgyzstan and China, with minor sections placed within Kazakhstan, Uzbekistan, and Tajikistan.
+I had seen big mountains before, but nothing had prepared me for the majesty of Kyrgyzstan's Tian Shan. Valleys so wide and ridges so long that distances stop making sense: a slope that looks like an hour's walk takes the whole afternoon, and a peak you hoped to reach by evening is still waiting for you days later.
 
-## Tian Shan meaning
-The Tian Shan (sometimes called Tengir-Too or Tengri Tagh; *Тянь-Шань* in Russian) means Mountains of Heaven or Heavenly Mountain. It is one of the highest mountain ranges in the whole world. With peaks reaching more than 7,000 meters above sea level, it literally touches heaven. The highest point, Jengish Chokusu (Russian name Pik Pobedy, *Пик Победы*), reaches an impressive 7,439 meters. It is located on the Kyrgyz-Chinese border.
+The expedition started just above Ak-Suu, a village on the edge of the mountains also known by its old Russian name, Teploklyuchenka. For the next two weeks we walked up the Ak-Suu valley, over the Aylanysh Pass, down past the Boz-Uchuk lakes, and finally into the Jergez valley. That made about 100 kilometers, thousands of meters of climbing, and a high point not far below 4,000 meters. The weather changed almost every hour: a curse for the hiker, but a blessing for the photographer.
 
-## Nature and animals
-Untouched valleys and deep forests are home to many unique species. The most endangered are the Siberian ibex, mountain sheep, and snow leopard.
+## Up the Ak-Suu valley
+The first days followed the Ak-Suu river upstream, deep into the Teploklyuchenka Game Reserve. We washed our clothes in the river, tried riding the shepherds' horses, waited out our first storm crouched under a big boulder, and spent the night on a pasture shared with cows and horses.
 
-A significant threat to nature is posed by relics of uranium mining during the 20th century. Many pits contain deposits of radioactive material that can be flooded out at any time because they are poorly secured.
+That turned out to be a mistake. When I came back from photographing the sunrise the next morning, the cows were chewing on our tent, with my expedition partner still inside, sawing logs.
 
-## Climate and climate change threat
-The Tian Shan has an alpine climate with many glaciers. During the summer, melting glaciers supply dry valleys with fresh water.
+We packed up the tent, still slimy with cow slobber, and kept walking up the valley. The pastures here were busy: a flock of sheep on one slope, a herd of cows on the next, then horses grazing freely, then goats picking their way across the rocks. Every bend in the valley seemed to belong to someone else's animals. On the river we spotted wild ducks of a kind we had only ever seen in city parks back home. By the afternoon the clouds had closed in again, and when the rain came, we pitched the tent early.
 
-Climate change affects the Tian Shan more than other places. While the global average decrease in glaciers since 1961 is 7%, the Tian Shan has lost more than 27% of its ice coverage. This development impacts nature on a large scale. It also threatens farmers in the valleys who depend on the water regime.
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-18.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-18.webp" alt="Blue tent pitched on an alpine meadow at sunset, Ak-Suu valley near Karakol, Kyrgyzstan" loading="lazy"></a>
+
+## Rain, mist, and kurut
+The next morning brought steady rain and the most beautiful mist of the whole expedition, drifting through the valley and wrapping around the peaks. We met a group of Korean hikers, waded through boggy meadows, and learned that at this altitude, cooking a simple lunch takes a full hour because water boils at a much lower temperature. A few local kids came by and gave us kurut, small balls of dried, salty cheese that people here carry everywhere. We had brought no dish soap, so sand from the riverbank did the job.
+
+On days like this, the light never stayed the same for more than a few minutes. Clouds would tear open, a ridge would flash bright green, and then everything would go gray again. I caught one of those moments in the photo below.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-06.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-06.webp" alt="Snowy peaks above a green alpine valley under dark clouds, Ak-Suu valley near Karakol, Kyrgyzstan" loading="lazy"></a>
+
+Years later, this photo became the winner of [Wiki Loves Earth 2024 in Kyrgyzstan](https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Earth_2024_in_Kyrgyzstan/Results#Winners).
+
+## The Ontor Glacier and the Aylanysh Pass
+The sun finally came out, and we turned a nearby boulder field into one giant clothes dryer. By now we were high enough to feel the altitude: headaches, heavy legs, and the need to stop and rest far more often than at home. While we rested, a herd of huge, ill-tempered cows decided we were in their way, and we decided they were right.
+
+I set off alone to the Ontor Glacier. Standing below it was already magical, but climbing up and being right inside the ice was a strange thrill: blue, cracked, and running with meltwater. On the way back, I slipped and slid down a slope of old ice studded with sharp little stones, and walked away with a lot less skin than I had arrived with.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-14.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-14.webp" alt="Meltwater streaming down turquoise ice of the Ontor Glacier, Kyrgyzstan" loading="lazy"></a>
+
+Then came the hardest climb of the expedition, up to the Aylanysh Pass. Marmots whistled from their burrows as we climbed, then dived out of sight whenever we came near. The top was the highest point of the whole expedition. From there we hurried down the other side toward the lakes, where snow was still lying in the middle of July. As proper adults, we turned it into a snowball fight. What a way to end a day that didn't finish until well after dusk.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-21.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-21.webp" alt="Twilight light on red peaks and small alpine lakes near the Aylanysh Pass, Kyrgyzstan" loading="lazy"></a>
+
+## Bird Rock and the Boz-Uchuk lakes
+On the other side of the pass, we swam in glacial lakes so cold they took our breath away, waded across a stream, and climbed a slope covered in boulders and wildflowers, only to drop steeply down again.
+
+The next day we followed a riverbed below a gorge, collecting interesting stones on the way, and then made the long climb up a moraine to the Boz-Uchuk lakes. Reaching the last and highest of them was a long, hard push. Next to it stood a rocky hill we nicknamed Bird Rock, after the crows that circled and called over it all day. Low, heavy clouds dragged across the lake, everything was gray stone, and the cawing only made it gloomier. In the evening it rained and hailed, and swarms of mayflies rose from the water.
+
+We camped there and talked with two other trekkers about the way ahead. Our plan was to continue to Jyrgalan, but by the end of that conversation, we had a new one.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-25.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-25.webp" alt="Boulder-strewn shallows of a mountain lake under stormy skies, Boz-Uchuk lakes, Kyrgyzstan" loading="lazy"></a>
+
+## Down the Boz-Uchuk valley
+The way down the valley was a gentle one. We stopped to talk with herders, children brought us wildflowers, and the path was scattered with white calcite stones. In places the trail simply turned into a stream, with stones to hop across for anyone feeling adventurous. Here, finding a flat spot for the tent took far longer than it should have.
+
+In Boz-Uchuk village we bought supplies in a tiny shop and moved over to Kara-Kyz for the second part of the expedition.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-29.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-29.webp" alt="Sunbeam lighting a green valley and meandering creek under heavy clouds, Boz-Uchuk valley, Kyrgyzstan" loading="lazy"></a>
+
+## The Jergez valley
+The Jergez valley began with 600 meters of climbing in the midday heat and a river crossing on a fallen tree trunk. The marmots were back. So were the horses, wandering around our camp at night, so I built a fence around the tent from dry branches I collected across the meadow. It probably wouldn't have stopped a determined horse, but it made me feel better.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-33.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-33.webp" alt="Pink-lit peaks behind a rocky meadow of lupines at dusk, Jergez valley, Kyrgyzstan" loading="lazy"></a>
+
+One morning we crossed the river, hid our backpacks in the forest, and set off with light packs toward a small lake high above the valley. A storm building over the ridges stopped us from reaching it: it was clearly faster than we were, so we turned around. Instead, I fetched our backpacks from the forest and carried them back across the river, so we could pitch the tent on this side.
+
+By evening, another storm caught up with us. Each flash lit up the whole valley through the tent walls, and the thunder followed less than a second later. The lightning was striking somewhere very close.
+
+The next day, another group of local kids came by with a bottle of sour whey for us to drink. From there the trail traversed the slope along the contour line and ended in a slippery tangle of wet forest, and we cooled off in a stream.
+
+## Storms over the valley
+That evening, our last in the mountains, we got the tent up just minutes before the rain started. Below us opened the huge valley of Karakol and Lake Issyk-Kul, and for hours we watched storms and curtains of rain roll across it toward the mountains on the far side, along the border with Kazakhstan. Then the sun set straight into the storm, pouring gold through the gaps in the clouds.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-35.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-35.webp" alt="Golden light breaking through dark storm clouds over the Issyk-Kul valley at sunset, Kyrgyzstan" loading="lazy"></a>
+
+Those storms over the enormous valleys are what I remember most. That, and how small we felt the whole time. The Tian Shan doesn't care whether you're there or not. It's just big, and old, and constantly changing its mind, and every so often it lets you see something you will never forget.
+
+## About the Tian Shan Mountains
+**Where are the Tian Shan Mountains?** The Tian Shan is a mountain range in Central Asia. Most of it lies in Kyrgyzstan and China, with smaller parts in Kazakhstan, Uzbekistan, and Tajikistan. In Kyrgyzstan, the area around Karakol and Lake Issyk-Kul is the classic starting point for trekking.
+
+**Tian Shan meaning.** The name means *Mountains of Heaven* or *Heavenly Mountains* (also Tengir-Too or Tengri Tagh; *Тянь-Шань* in Russian). With peaks above 7,000 meters, it is one of the highest mountain ranges in the world. The highest point, Jengish Chokusu (Pik Pobedy, *Пик Победы*), reaches 7,439 meters on the Kyrgyz-Chinese border.
+
+**Nature and climate.** The valleys and forests are home to the Siberian ibex, wild mountain sheep, and the endangered snow leopard. The range has an alpine climate, and in summer, melting glaciers supply the dry valleys below with water. Climate change is hitting the Tian Shan especially hard: while glaciers worldwide have shrunk by about 7% since 1961, the Tian Shan has lost more than 27% of its ice, threatening the farmers who depend on that water.
 
 ## Tian Shan photo gallery
 
