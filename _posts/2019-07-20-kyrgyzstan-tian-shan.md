@@ -19,7 +19,11 @@ The first days followed the Ak-Suu river upstream, deep into the Teploklyuchenka
 
 That turned out to be a mistake. When I came back from photographing the sunrise the next morning, the cows were chewing on our tent, with my expedition partner still inside, sawing logs.
 
-We packed up the tent, still slimy with cow slobber, and kept walking up the valley. The pastures here were busy: a flock of sheep on one slope, a herd of cows on the next, then horses grazing freely, then goats picking their way across the rocks. Every bend in the valley seemed to belong to someone else's animals. On the river we spotted wild ducks of a kind we had only ever seen in city parks back home. By the afternoon the clouds had closed in again, and when the rain came, we pitched the tent early.
+We packed up the tent, still slimy with cow slobber, and kept walking up the valley. The pastures here were busy: a flock of sheep on one slope, a herd of cows on the next, then horses grazing freely, then goats picking their way across the rocks. Every bend in the valley seemed to belong to someone else's animals.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-37.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-37.webp" alt="Large flock of sheep grazing on a green mountain pasture below cloud-wrapped peaks, Ak-Suu valley, Kyrgyzstan" loading="lazy"></a>
+
+On the river we spotted wild ducks of a kind we had only ever seen in city parks back home. By the afternoon the clouds had closed in again, and when the rain came, we pitched the tent early.
 
 <a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-18.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-18.webp" alt="Blue tent pitched on an alpine meadow at sunset, Ak-Suu valley near Karakol, Kyrgyzstan" loading="lazy"></a>
 
@@ -67,6 +71,8 @@ The Jergez valley began with 600 meters of climbing in the midday heat and a riv
 One morning we crossed the river, hid our backpacks in the forest, and set off with light packs toward a small lake high above the valley. A storm building over the ridges stopped us from reaching it: it was clearly faster than we were, so we turned around. Instead, I fetched our backpacks from the forest and carried them back across the river, so we could pitch the tent on this side.
 
 By evening, another storm caught up with us. Each flash lit up the whole valley through the tent walls, and the thunder followed less than a second later. The lightning was striking somewhere very close.
+
+<a href="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-34.webp" data-lightbox="story"><img src="/img/kyrgyzstan-tian-shan-2019/kyrgyzstan-tian-shan-2019-34.webp" alt="Gnarled old juniper tree at twilight on a mountain slope, Jergez valley, Kyrgyzstan" loading="lazy"></a>
 
 The next day, another group of local kids came by with a bottle of sour whey for us to drink. From there the trail traversed the slope along the contour line and ended in a slippery tangle of wet forest, and we cooled off in a stream.
 

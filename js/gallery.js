@@ -1,5 +1,6 @@
-// Photo viewer: opens any <a data-lightbox="group"> link in PhotoSwipe.
-// Links that share the same data-lightbox value open as one swipeable set.
+// Photo viewer: opens any <a data-lightbox> link in PhotoSwipe.
+// All such links on a page (header photo, story photos, gallery) open as one
+// swipeable set, in the order they appear on the page.
 import PhotoSwipeLightbox from '../photoswipe/photoswipe-lightbox.esm.min.js';
 
 // Full-size photos on this site are exported at 1400px on the long edge.
@@ -98,10 +99,6 @@ document.addEventListener('click', function (e) {
   var link = e.target.closest('a[data-lightbox]');
   if (!link) return;
   e.preventDefault();
-  var group = link.getAttribute('data-lightbox');
-  var links = Array.prototype.filter.call(
-    document.querySelectorAll('a[data-lightbox]'),
-    function (a) { return a.getAttribute('data-lightbox') === group; }
-  );
+  var links = Array.prototype.slice.call(document.querySelectorAll('a[data-lightbox]'));
   lightbox.loadAndOpen(links.indexOf(link), links.map(toSlide));
 });
