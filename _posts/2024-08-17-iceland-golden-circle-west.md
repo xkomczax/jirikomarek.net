@@ -32,7 +32,7 @@ That U-turn was the best decision I made on the whole trip. On the way back I st
 <a href="/img/iceland-golden-circle-west-2024/iceland-golden-circle-west-2024-07.webp" data-lightbox="story"><img src="/img/iceland-golden-circle-west-2024/iceland-golden-circle-west-2024-07.webp" alt="Vestrahorn peaks above moss-covered dunes" loading="lazy"></a>
 
 ## The night on the mountain
-A side trip into the highlands at Þakgil got me a glacier view that alone justified the whole detour, but the way back down split us onto two different paths, and a phone died at exactly the wrong moment. What should have been an hour's walk turned into hours of not knowing where everyone was, then a headlamp climb back up the mountain in the dark to close the gap myself. We were back at camp well past midnight. It's a far better story now than it was while it was happening.
+I wasn't on my own for the highland part of the trip. A side trip into the highlands at Þakgil got me a glacier view that alone justified the whole detour, but the way back down split us onto two different paths, and a phone died at exactly the wrong moment. What should have been an hour's walk turned into hours of not knowing where everyone was, then a headlamp climb back up the mountain in the dark to close the gap myself. We were back at camp well past midnight. It's a far better story now than it was while it was happening.
 
 <a href="/img/iceland-golden-circle-west-2024/iceland-golden-circle-west-2024-13.webp" data-lightbox="story"><img src="/img/iceland-golden-circle-west-2024/iceland-golden-circle-west-2024-13.webp" alt="Glacier view from the highlands at Þakgil" loading="lazy"></a>
 
