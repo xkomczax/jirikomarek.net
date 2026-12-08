@@ -21,6 +21,7 @@ redirect_from:
 ---
 
 ## Photography Tips & Tricks
+* [How to fix DJI DNG vignetting and green cast in Capture One](/photo-wiki/capture-one-dji-dng-vignetting-green-cast/)🇬🇧
 * [Helios 44m: the best cheap lens for beautiful bokeh](/photo-wiki/helios-44m-lens-for-beautiful-bokeh/)🇬🇧
 * [Which lens to choose for landscape photography](/photo-wiki/which-lens-to-choose-for-landscape-photography/)🇬🇧
 
