@@ -1,7 +1,7 @@
 ---
 layout:   post
-title:    "Yosemite Valley photography: waterfalls, moonbow, and views"
-description: "Yosemite Valley photography: Yosemite Falls, the moonbow at night, and Tunnel View in Yosemite National Park."
+title:    "Yosemite Valley photography: waterfalls and viewpoints"
+description: "Yosemite Valley photography: photos of Yosemite Falls, Vernal Fall, Nevada Fall, Half Dome, and Tunnel View in Yosemite National Park."
 date:     2022-05-30 12:00:00 +0000
 last_modified_at: 2026-12-15 12:00:00 +0000
 image:    /img/previews/moonbow-in-yosemite-valley.webp
@@ -15,10 +15,8 @@ Yosemite National Park is home to some of the world's tallest and most beautiful
     </article>
 </div>
 
-## Yosemite moonbow
-A moonbow is a rainbow made by moonlight, and Yosemite Falls is one of the best places in the world to photograph one. The setup has to be just right: the skies have to be clear, and the moon has to be around its fullest, but it can't be hidden behind Sentinel Dome on the opposite side of the valley. These circumstances are hard to meet, so it appears only on a few nights each spring - but it is always a spectacular view.
-
-For dates, viewpoints, and camera settings, see my guide: [Yosemite moonbow: when, where, and how to photograph it](/photo-wiki/yosemite-moonbow/).
+## Yosemite Falls at night
+On a few clear spring nights around the full moon, a rainbow made by moonlight appears in the spray of Yosemite Falls. For dates, viewpoints, and camera settings, see my [Yosemite moonbow guide](/photo-wiki/yosemite-moonbow/).
 
 <div class="row">
     <article class="article col col-12 col-t-12">
