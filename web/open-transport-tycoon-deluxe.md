@@ -12,6 +12,7 @@ OpenTTD neboli Open Transport Tycoon Deluxe je svobodná (open source) předěl�
 <a href="/img/other/openttd/openttd-uvodni-obrazovka.webp" data-lightbox="page-gallery" data-pswp-width="1920" data-pswp-height="1011"><img src="/img/thumbnails/other/openttd/openttd-uvodni-obrazovka.webp" width="1000" height="527" alt="Úvodní obrazovka hry OpenTTD s městem, letištěm, přístavem a železnicí"></a>
 
 *Úvodní obrazovka OpenTTD (starší verze 1.3.3). Zdroj: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OpenTTD-1.3.3-en.png), autoři [OpenTTD](https://www.openttd.org/) a OpenGFX (GPL)*
+{:.photo-caption}
 
 ## Co je OpenTTD a Transport Tycoon Deluxe
 
@@ -30,7 +31,9 @@ Na první pohled vám asi obě hry přijdou totožné, ovšem po pár minutách 
 <li class="is-landscape" style="--r: 1.3319"><a href="/img/other/openttd/openttd-velkomesto.webp" data-lightbox="page-gallery" data-pswp-width="1280" data-pswp-height="961"><img src="/img/thumbnails/other/openttd/openttd-velkomesto.webp" alt="Velkoměsto s mrakodrapy a elektrárnou ve hře OpenTTD" loading="lazy"></a></li>
 </ul>
 </article>
-*Město se železnicí, obří nádraží a velkoměsto. Zdroj: Wikimedia Commons, [Derpy Hooves](https://commons.wikimedia.org/wiki/File:Farhill_Transport,_14th_Mar_1939.png) (GPL), [KamuiZero](https://commons.wikimedia.org/wiki/File:OpenTTD_1_5_MegaStation_with_FIRS.png) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Derpy Hooves](https://commons.wikimedia.org/wiki/File:Cardhill_Transport,_2000-06-25.png) (GPL). Obrázky byly převedeny do formátu WebP.*
+
+*Město se železnicí, obří nádraží a velkoměsto. Zdroj: Wikimedia Commons, [Derpy Hooves](https://commons.wikimedia.org/wiki/File:Farhill_Transport,_14th_Mar_1939.png) (GPL), [KamuiZero](https://commons.wikimedia.org/wiki/File:OpenTTD_1_5_MegaStation_with_FIRS.png) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Derpy Hooves](https://commons.wikimedia.org/wiki/File:Cardhill_Transport,_2000-06-25.png) (GPL).*
+{:.photo-caption}
 
 ### Železnice
 

@@ -124,6 +124,14 @@ img {
 }
 
 
+// Small caption with credits under a photo or a gallery: add {:.photo-caption}
+.photo-caption {
+  font-size: 13px;
+  line-height: 1.5;
+  color: $gray-blue;
+}
+
+
 // Links
 a {
     text-decoration: none;
