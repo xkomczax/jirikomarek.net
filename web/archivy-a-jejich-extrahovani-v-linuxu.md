@@ -9,6 +9,8 @@ redirect_from: /web/Archivy_a_jejich_extrahování_v_Linuxu/
 
 Přehled příkazů, kterými v Linuxu rozbalíte nejběžnější archivy. Instalační příkazy platí pro Debian, Ubuntu a odvozené distribuce.
 
+<div class="table-container" markdown="1">
+
 | Archiv | Rozbalení | Výpis obsahu |
 |---|---|---|
 | .tar.gz, .tgz | `tar xf archiv.tar.gz` | `tar tf archiv.tar.gz` |
@@ -18,6 +20,8 @@ Přehled příkazů, kterými v Linuxu rozbalíte nejběžnější archivy. Inst
 | .zip | `unzip archiv.zip` | `unzip -l archiv.zip` |
 | .rar | `unrar x archiv.rar` | `unrar l archiv.rar` |
 | .7z | `7z x archiv.7z` | `7z l archiv.7z` |
+
+</div>
 
 ## Rozbalení tar.gz, tar.bz2, tar.xz a tar.zst
 

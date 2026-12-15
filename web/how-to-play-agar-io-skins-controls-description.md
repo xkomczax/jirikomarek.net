@@ -9,17 +9,15 @@ published: true
 [Agar.io](https://agar.io/) is a multiplayer browser game created by Brazilian developer Matheus Valadares and released on April 28, 2015. It is published by Miniclip and is also available as a mobile app for iOS and Android. More than ten years later, the game is still online, and this guide explains how to play Agar.io, its controls, skins, and game modes.
 
 ## Game principle
-The player controls a small cell using a mouse. The cell grows when it eats agar (small colored dots) or competitors' cells. In the upper-right corner, there are statistics with the top 10 players. The game's goal is to eat as much as possible and get to the highest position. As the cell grows, it moves slower. On the other hand, the visible area expands.
+The player controls a small cell using a mouse. The cell grows when it eats agar (small colored dots) or competitors' cells. In the upper-right corner, there is a leaderboard with the top 10 players. The game's goal is to eat as much as possible and get to the highest position. As the cell grows, it moves slower. On the other hand, the visible area expands.
 
 When the cell rides over a significantly smaller cell, it swallows the other cell and gains size. But if a bigger cell drives over a virus, it explodes into many smaller parts. This flock of cells gains higher speed (equivalent to their size) but can easily be swallowed by other cells.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
-<div class="imagegallery">
-<li><a href="/img/other/agar-io/frontpage-of-agar-io-game-online.webp"><img src="/img/thumbnails/other/agar-io/frontpage-of-agar-io-game-online.webp" alt="Front page of the Agar.io online game" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/third-position-in-agar-io-ffa-mode.webp"><img src="/img/thumbnails/other/agar-io/third-position-in-agar-io-ffa-mode.webp" alt="Third position on the leaderboard" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp"><img src="/img/thumbnails/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp" alt="End of the FFA mode in the Agar.io game" loading="lazy"></a></li>
-</div>
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/frontpage-of-agar-io-game-online.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/frontpage-of-agar-io-game-online.webp" alt="Front page of the Agar.io online game" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/third-position-in-agar-io-ffa-mode.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/third-position-in-agar-io-ffa-mode.webp" alt="Third position on the leaderboard" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp" alt="End of the FFA mode in the Agar.io game" loading="lazy"></a></li>
 </ul>
 </article>
 
@@ -44,12 +42,10 @@ The viruses also work differently: instead of duplicating after seven shots of m
 The classic and party modes have identical rules. The only difference is that the other players on the server in the party mode are only friends you invited.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
-<div class="imagegallery">
-<li><a href="/img/other/agar-io/agar-io-beginning-of-the-game.webp"><img src="/img/thumbnails/other/agar-io/agar-io-beginning-of-the-game.webp" alt="Beginning of the Agar.io game in the FFA mode" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/teams-game-in-agar-io-online-game.webp"><img src="/img/thumbnails/other/agar-io/teams-game-in-agar-io-online-game.webp" alt="Teams game in the Agar.io online game" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp"><img src="/img/thumbnails/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp" alt="Battle Royale game mode in Agar.io" loading="lazy"></a></li>
-</div>
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/agar-io-beginning-of-the-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/agar-io-beginning-of-the-game.webp" alt="Beginning of the Agar.io game in the FFA mode" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/teams-game-in-agar-io-online-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/teams-game-in-agar-io-online-game.webp" alt="Teams game in the Agar.io online game" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp" alt="Battle Royale game mode in Agar.io" loading="lazy"></a></li>
 </ul>
 </article>
 
@@ -68,10 +64,10 @@ The player controls the cell by mouse movement. If the player moves the pointer 
 The zone where one can operate is a square battlefield. In the Battle Royale mode, the *safe area* shrinks into smaller circles.
 
 ### How to split in Agar.io
-The cell splits into two parts by pressing the **Space button** (works only for cells of a certain size). It is handy in two situations: to gain speed if the cell is chased by a bigger player (smaller cells are faster than the bigger ones). More often, splitting is used for eating other cells. If the cell is double the size of a nearby competitor, the player can split by pressing Space in the direction of movement. The initial speed is very high, and if they don't miss (and their cell is sufficiently bigger), the other cell is eaten. These two parts will merge after some time. One can observe merging beforehand by the behavior of the cell's parts: if one piece slowly penetrates another, the merge is coming.
+The cell splits into two parts by pressing the **Space button** (works only for cells of a certain size). It is handy in two situations. The first is escaping from a bigger player, because smaller cells are faster than bigger ones. The second, more common one is eating other cells. If the cell is double the size of a nearby competitor, the player can split by pressing Space in the direction of movement. The initial speed is very high, and if they don't miss (and their cell is sufficiently bigger), the other cell is eaten. These two parts will merge after some time. One can observe merging beforehand by the behavior of the cell's parts: if one piece slowly penetrates another, the merge is coming.
 
 ### Ejecting mass
-The last button is the **W** key. The player fires small parts of their own mass into open space by pressing it. There are a few use cases:
+The last control is the **W** key. The player fires small parts of their own mass into open space by pressing it. There are a few use cases:
 * You can *feed* someone else, which is very useful in the Teams' game mode. It is often used when one cell is chased by another one from a different team: by feeding, you can grow your teammate and change the positions of predator and prey. The efficiency is only 80%, which means one player gets just 80% of the mass given away by the other one.
 * In the FFA mode, it is used to duplicate viruses. A fed virus starts to grow, and at a specific moment (after it is fed 7 times), it reproduces. The newly created virus fires in the opposite direction of the last feeding. This technique is used for destroying much bigger competitors.
 * It is also used as a form of communication (by shooting mass onto another cell, you can proclaim peace or ask for help to destroy another cell). Sometimes, symbiotic partnerships are created when a smaller cell helps the bigger one and gets protection as a reward.
@@ -80,12 +76,10 @@ The last button is the **W** key. The player fires small parts of their own mass
 Zooming in and out is possible using the scroll wheel.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
-<div class="imagegallery">
-<li><a href="/img/other/agar-io/feeding-others-with-my-agar.webp"><img src="/img/thumbnails/other/agar-io/feeding-others-with-my-agar.webp" alt="Feeding others with your own mass using the W key in Agar.io" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/split-cells-in-agar-io-game.webp"><img src="/img/thumbnails/other/agar-io/split-cells-in-agar-io-game.webp" alt="Split cells in Agar.io" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/agar-io-end-of-the-game.webp"><img src="/img/thumbnails/other/agar-io/agar-io-end-of-the-game.webp" alt="End of the Agar.io game with statistics" loading="lazy"></a></li>
-</div>
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/feeding-others-with-my-agar.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/feeding-others-with-my-agar.webp" alt="Feeding others with your own mass using the W key in Agar.io" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/split-cells-in-agar-io-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/split-cells-in-agar-io-game.webp" alt="Split cells in Agar.io" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/agar-io-end-of-the-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/agar-io-end-of-the-game.webp" alt="End of the Agar.io game with statistics" loading="lazy"></a></li>
 </ul>
 </article>
 
@@ -95,7 +89,7 @@ Skins change the look of your cell. Click the **Skins** button next to the nickn
 ## Tips and tricks
 If you are small and want to drive between two big ones, don't be afraid. Nobody will split, because you are too small a reward, and they would become more vulnerable to other enemies.
 
-It also works in team mode if you try to escape between two enemy teams' cells. You can also make off from two cells of the same color or two parts of a split cell.
+It also works in team mode if you try to escape between two enemy teams' cells. You can also slip away between two cells of the same color or two parts of a split cell.
 
 If you are playing the Teams' game and your partner is in danger, feed them. They will outgrow the enemy and swallow its cell.
 

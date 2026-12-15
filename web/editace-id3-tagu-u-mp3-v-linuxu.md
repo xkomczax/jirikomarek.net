@@ -15,6 +15,8 @@ Pro úplnost: ID3 tagy používá formát MP3. FLAC a OGG ukládají stejné inf
 
 Oblíbený Mp3tag existuje pro Windows a macOS, v Linuxu jej lze spustit pouze přes Wine. Nativních alternativ je ale dost:
 
+<div class="table-container" markdown="1">
+
 | Program | Ovládání | Hodí se pro |
 |---|---|---|
 | puddletag | grafické | přechod z Mp3tag, tabulkové zobrazení |
@@ -23,6 +25,8 @@ Oblíbený Mp3tag existuje pro Windows a macOS, v Linuxu jej lze spustit pouze p
 | EasyTAG | grafické | jednoduché úpravy a přejmenování |
 | Ex Falso | grafické | úpravy mnoha souborů najednou |
 | eyeD3 | příkazová řádka | skripty, pouze MP3 |
+
+</div>
 
 Všechny jsou dostupné v repozitářích Debianu a najdete je i ve většině ostatních distribucí.
 

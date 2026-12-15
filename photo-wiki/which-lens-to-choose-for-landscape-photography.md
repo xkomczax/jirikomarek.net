@@ -44,7 +44,7 @@ When using a wide or ultra-wide-angle lens, fill the foreground with something e
 - tricky for beginners
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
+<ul class="image-gallery is-row">
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-wide-angle/lens-for-landscape-photography-wide-angle-1.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-wide-angle/lens-for-landscape-photography-wide-angle-1.webp" alt="Waterfall in a forest photographed with a wide-angle lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-wide-angle/lens-for-landscape-photography-wide-angle-2.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-wide-angle/lens-for-landscape-photography-wide-angle-2.webp" alt="Frost-covered bent trees in snow against the sun, taken with a wide-angle lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-wide-angle/lens-for-landscape-photography-wide-angle-3.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-wide-angle/lens-for-landscape-photography-wide-angle-3.webp" alt="Mountain lake with large rocks in the foreground, taken with a wide-angle lens" loading="lazy"></a></li>
@@ -66,7 +66,7 @@ This is also a good focal length for learning composition, because the lens does
 - the angle of view is unlikely to impress on its own, so you need strong light or composition
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
+<ul class="image-gallery is-row">
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-normal/lens-for-landscape-photography-normal-1.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-normal/lens-for-landscape-photography-normal-1.webp" alt="Green mountain valley with a winding river, taken with a normal lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-normal/lens-for-landscape-photography-normal-2.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-normal/lens-for-landscape-photography-normal-2.webp" alt="Blooming orchard with two people having a picnic, taken with a normal lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-normal/lens-for-landscape-photography-normal-3.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-normal/lens-for-landscape-photography-normal-3.webp" alt="Foggy forest with an orange autumn tree, taken with a normal lens" loading="lazy"></a></li>
@@ -93,7 +93,7 @@ Telephoto lenses allow you to magnify a far-off mountain range, isolate elements
 - shallow depth of field, so you must choose the focus point carefully
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
+<ul class="image-gallery is-row">
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-telephoto/lens-for-landscape-photography-telephoto-1.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-telephoto/lens-for-landscape-photography-telephoto-1.webp" alt="Frosted forest filling the frame, taken with a telephoto lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-telephoto/lens-for-landscape-photography-telephoto-2.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-telephoto/lens-for-landscape-photography-telephoto-2.webp" alt="Sunlit mountain ridge above a dark spruce forest, taken with a telephoto lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-telephoto/lens-for-landscape-photography-telephoto-3.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-telephoto/lens-for-landscape-photography-telephoto-3.webp" alt="Layers of fields with a standalone tree, taken with a telephoto lens" loading="lazy"></a></li>
@@ -110,11 +110,15 @@ Prime lenses usually have a lower f-number, which lets in more light. In landsca
 
 These are examples of zooms in each range for full-frame mirrorless cameras. The f/4 versions are usually a better fit for landscapes than the f/2.8 ones because they are lighter and cheaper.
 
+<div class="table-container" markdown="1">
+
 | System | Wide-angle | Standard | Telephoto |
 |---|---|---|---|
 | Canon RF | RF 14-35mm f/4 | RF 24-105mm f/4 | RF 70-200mm f/4 |
 | Nikon Z | Z 14-30mm f/4 | Z 24-120mm f/4 | Z 70-180mm f/2.8 |
 | Sony E | FE 16-35mm f/4 | FE 24-105mm f/4 | FE 70-200mm f/4 |
+
+</div>
 
 Before buying, check whether the lens accepts standard screw-in filters. A polarizer reduces reflections and haze, and an ND filter lets you blur water with a long exposure. Some ultra-wide lenses have a bulging front element that needs a special filter holder. On very wide lenses, a polarizer can also darken the sky unevenly.
 
@@ -129,7 +133,7 @@ There isn't a single best lens. It always depends on what you are trying to capt
 To save weight on a longer hike, take only two: a 24-105mm and either a wide-angle or a telephoto lens, depending on the terrain.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
+<ul class="image-gallery is-row">
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-all/lens-for-landscape-photography-all-1.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-all/lens-for-landscape-photography-all-1.webp" alt="Sunset over a grass field with a dandelion in the foreground, taken with a wide-angle lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-all/lens-for-landscape-photography-all-2.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-all/lens-for-landscape-photography-all-2.webp" alt="Sun rays above a river in a mountain valley, taken with a normal lens" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/lens-for-landscape-photography-all/lens-for-landscape-photography-all-3.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/lens-for-landscape-photography-all/lens-for-landscape-photography-all-3.webp" alt="Treetops rising from golden morning fog, taken with a telephoto lens" loading="lazy"></a></li>

@@ -72,7 +72,7 @@ The main part of the file is a `urls` array. Each entry describes one test URL:
 }
 ```
 
-The `kind` field says what role the page plays. `positive` means the page has the defect and should be flagged. `near_miss` means it looks suspect but is fine and should not be flagged. `support` marks helper pages, such as the final target of a redirect chain. At the time of writing, the key holds 294 URLs: 169 positives, 103 near misses, and 22 support pages.
+The `kind` field says what role the page plays. `positive` means the page has the defect and should be flagged. `near_miss` means it looks suspect but is fine and should not be flagged. `support` marks helper pages, such as the final target of a redirect chain. At the time of writing, the key holds 296 URLs: 170 positives, 104 near misses, and 22 support pages.
 
 Besides the URL list, the key contains:
 

@@ -9,6 +9,10 @@ redirect_from: /web/Open_Transport_Tycoon_Deluxe/
 
 OpenTTD neboli Open Transport Tycoon Deluxe je svobodná (open source) předělávka legendární strategie Transport Tycoon Deluxe. Hra je stále aktivně vyvíjena, je kompletně v češtině, funguje na Windows, macOS i Linuxu a z oficiálního webu ji stáhnete zdarma. V době aktualizace tohoto článku (prosinec 2026) je poslední stabilní verzí 15.3.
 
+<a href="/img/other/openttd/openttd-hlavni-nabidka.webp" data-lightbox="page-gallery" data-pswp-width="1600" data-pswp-height="860"><img src="/img/thumbnails/other/openttd/openttd-hlavni-nabidka.webp" width="1000" height="538" alt="Hlavní nabídka hry OpenTTD ve verzi 15.3"></a>
+
+*Hlavní nabídka OpenTTD 15.3. Zdroj: [theki, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OpenTTD-15.3-en.png) (GPLv2)*
+
 ## Co je OpenTTD a Transport Tycoon Deluxe
 
 Pro ty, kteří by vůbec nevěděli, o jakou hru se jedná, ji v krátkosti představím. Transport Tycoon Deluxe vytvořil Chris Sawyer a v roce 1995 jej vydala firma MicroProse. Dostanete na starost dopravní firmu a vaším úkolem je vydělávat přepravou cestujících a zboží. Můžete budovat železnice napříč celou mapou, rozvíjet silniční síť, stavět letiště a dokonce i milovníci lodí si přijdou na své. Zkrátka doprava se vším všudy. Podle mě se jedná o nejlepší dopravní simulátor, jaký kdy spatřil světlo světa.
@@ -18,6 +22,15 @@ OpenTTD zachovává vzhled i princip originálu, ale odstraňuje spoustu jeho om
 ## Čím se OpenTTD liší od originálu
 
 Na první pohled vám asi obě hry přijdou totožné, ovšem po pár minutách pocítíte znatelné rozdíly.
+
+<article class="article col col-12 col-t-12">
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.3174"><a href="/img/other/openttd/openttd-mesto-a-zeleznice.webp" data-lightbox="page-gallery" data-pswp-width="1266" data-pswp-height="961"><img src="/img/thumbnails/other/openttd/openttd-mesto-a-zeleznice.webp" alt="Město obklopené železničními tratěmi a nádražími ve hře OpenTTD" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.8881"><a href="/img/other/openttd/openttd-velke-nadrazi.webp" data-lightbox="page-gallery" data-pswp-width="1012" data-pswp-height="536"><img src="/img/thumbnails/other/openttd/openttd-velke-nadrazi.webp" alt="Rozsáhlé nákladové nádraží s mnoha kolejemi ve hře OpenTTD" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.3319"><a href="/img/other/openttd/openttd-velkomesto.webp" data-lightbox="page-gallery" data-pswp-width="1280" data-pswp-height="961"><img src="/img/thumbnails/other/openttd/openttd-velkomesto.webp" alt="Velkoměsto s mrakodrapy a elektrárnou ve hře OpenTTD" loading="lazy"></a></li>
+</ul>
+</article>
+*Město se železnicí, obří nádraží a velkoměsto. Zdroj: Wikimedia Commons, [Derpy Hooves](https://commons.wikimedia.org/wiki/File:Farhill_Transport,_14th_Mar_1939.png) (GPL), [KamuiZero](https://commons.wikimedia.org/wiki/File:OpenTTD_1_5_MegaStation_with_FIRS.png) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Derpy Hooves](https://commons.wikimedia.org/wiki/File:Cardhill_Transport,_2000-06-25.png) (GPL). Obrázky byly převedeny do formátu WebP.*
 
 ### Železnice
 

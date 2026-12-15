@@ -12,17 +12,15 @@ redirect_from:
 [Agar.io](https://agar.io/) (často psáno také agario) je webová hra, ve které jezdíte se svou buňkou po hrací ploše, požíráte agar a menší soupeře a snažíte se vyhnout virům a větším soupeřům. Hru vytvořil brazilský vývojář Matheus Valadares a spustil ji 28. dubna 2015. Vydává ji společnost Miniclip a kromě prohlížeče je dostupná i jako mobilní aplikace pro iOS a Android. Ani po více než deseti letech hra nezanikla a tento návod popisuje, jak Agar.io hrát, jak funguje ovládání, skiny a herní módy.
 
 ## Herní princip
-Hráč myší ovládá malou buňku, která roste tím, jak kolem sebe sbírá agar (malé barevné kuličky) či jiné buňky. V pravém horním rohu je vždy statistika s top 10 hráči dané hry. Cílem ostatních je získat větší a větší podíl a dostat se na úkor ostatních na co nejvyšší pozici. S tím, jak buňka roste, se však zároveň zpomaluje, ovšem zvětšuje se oblast, kterou ze své pozice vidí.
+Hráč myší ovládá malou buňku, která roste tím, jak kolem sebe sbírá agar (malé barevné kuličky) či jiné buňky. V pravém horním rohu je vždy statistika s top 10 hráči dané hry. Cílem hry je získávat větší a větší podíl a dostat se na úkor ostatních na co nejvyšší pozici. S tím, jak buňka roste, se však zároveň zpomaluje, ovšem zvětšuje se oblast, kterou ze své pozice vidí.
 
 Pokud najede znatelně větší buňka na menší, pozře ji a tím se zvětší. Ovšem najede-li od určité velikosti na bacil (zelená zubatá kolečka), ten buňku rozstřelí na malé dílky do celého okolí. Tím hráč sice získá rychlost, ale je snadnou kořistí pro další hráče.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
-<div class="imagegallery">
-<li><a href="/img/other/agar-io/frontpage-of-agar-io-game-online.webp"><img src="/img/thumbnails/other/agar-io/frontpage-of-agar-io-game-online.webp" alt="Hlavní stránka online hry agar.io" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/third-position-in-agar-io-ffa-mode.webp"><img src="/img/thumbnails/other/agar-io/third-position-in-agar-io-ffa-mode.webp" alt="Třetí pozice ve hře" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp"><img src="/img/thumbnails/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp" alt="Konec hry v FFA módu" loading="lazy"></a></li>
-</div>
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/frontpage-of-agar-io-game-online.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/frontpage-of-agar-io-game-online.webp" alt="Hlavní stránka online hry agar.io" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/third-position-in-agar-io-ffa-mode.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/third-position-in-agar-io-ffa-mode.webp" alt="Třetí pozice ve hře" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/end-of-the-ffa-mode-in-agar-io.webp" alt="Konec hry v FFA módu" loading="lazy"></a></li>
 </ul>
 </article>
 
@@ -39,18 +37,16 @@ V týmovém módu je v pravém horním rohu místo top 10 hráčů koláčový g
 ### Experimental
 Po některých novinkách, které se u většiny hráčů nesetkaly se souhlasem, byla založena nová větev Experimental, kde se zkoušejí věci, které se v případě úspěchu přesunou do hlavní větve. Novinkou, která byla přidána 11. 6. 2015, je buňka Matka: těch je několik, nacházejí se různě po hracím poli a střílí okolo sebe 10 % veškerého agaru, který se ve hře objeví. Najedete-li na tuto buňku, ta vás pohltí a okamžitě do okolí vystřelí množství agaru podle velikosti buňky, která do ní najela.
 
-Ve větvi experimental také fungují jinak bacily: pokud do nich hráč střílí svoji hmotu, bacil nijak neroste, pouze vystřelí nový bacil opačným směrem, než do něj krmíte.
+Ve větvi Experimental také fungují jinak bacily: pokud do nich hráč střílí svoji hmotu, bacil nijak neroste, pouze vystřelí nový bacil opačným směrem, než do něj krmíte.
 
 ### Párty
 Mód párty se nijak neliší od klasické hry všichni proti všem, jediný rozdíl je v tom, že tyto hry jsou soukromé a hrajete v nich pouze proti přátelům, které jste si sami pozvali.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
-<div class="imagegallery">
-<li><a href="/img/other/agar-io/agar-io-beginning-of-the-game.webp"><img src="/img/thumbnails/other/agar-io/agar-io-beginning-of-the-game.webp" alt="Začátek hry v FFA módu" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/teams-game-in-agar-io-online-game.webp"><img src="/img/thumbnails/other/agar-io/teams-game-in-agar-io-online-game.webp" alt="Týmová hra v agar.io" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp"><img src="/img/thumbnails/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp" alt="Herní mód Battle Royale" loading="lazy"></a></li>
-</div>
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/agar-io-beginning-of-the-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/agar-io-beginning-of-the-game.webp" alt="Začátek hry v FFA módu" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/teams-game-in-agar-io-online-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/teams-game-in-agar-io-online-game.webp" alt="Týmová hra v agar.io" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/agar-io-area-is-shrinking-in-battle-royale.webp" alt="Herní mód Battle Royale" loading="lazy"></a></li>
 </ul>
 </article>
 
@@ -65,17 +61,15 @@ Na úvodní stránce hráč zvolí přezdívku, vybere herní mód, případně 
 
 Buňka se ovládá pomocí pohybů myši v omezeném čtvercovém poli, kdy směr buňky v 2D prostoru je dán polohou myši. Zajedete-li tedy myší doleva, pojede tímto směrem i vaše buňka. Na mobilu a tabletu si Agar.io zahrajete v oficiální aplikaci pro iOS a Android, kde se buňka ovládá dotykem.
 
-Pomocí mezerníku lze vaši buňku rozdělit (je-li dostatečně velká). To je výhodné ve dvou situacích: jste-li pronásledován větší buňkou, od které hrozí pozření, můžete se rozdělit a tak uniknout (malé buňky jsou rychlejší než ty velké), případně si takto necháte sežrat pouze část své buňky. Daleko častěji se však dobrovolně rozdělují buňky v situacích, kdy jsou již dostatečně velké a kolem nich se pohybuje jedna či více malých buněk. Rozdělením se polovina buňky "odpálí" ve směru pohybu a je-li dostatečně velká, tak pozře vše co je v cílové destinaci. K opětovnému sloučení dochází po určitém čase, což lze vypozorovat tak, že při dotyku se buňky do sebe jakoby vlévají.
+Pomocí mezerníku lze vaši buňku rozdělit (je-li dostatečně velká). To je výhodné ve dvou situacích: jste-li pronásledováni větší buňkou, od které hrozí pozření, můžete se rozdělit a tak uniknout (malé buňky jsou rychlejší než ty velké), případně si takto necháte sežrat pouze část své buňky. Daleko častěji se však dobrovolně rozdělují buňky v situacích, kdy jsou již dostatečně velké a kolem nich se pohybuje jedna či více malých buněk. Rozdělením se polovina buňky "odpálí" ve směru pohybu a je-li dostatečně velká, tak pozře vše, co jí stojí v cestě. K opětovnému sloučení dochází po určitém čase, což lze vypozorovat tak, že při dotyku se buňky do sebe jakoby vlévají.
 
-Poslední možností je klávesa "W". Pomocí ní hráč střílí část své buňky do prostoru. To opět plní dvě základní funkce. Buďto tímto "krmíte" někoho dalšího, což je zvlášť výhodné v týmovém módu, neboť je to jedna z cest k získání dominantního postavení týmu. Účinnost je však jen 80 %, tj. přijímající hráč získá pouze 80 % hmoty, kterou vystřelíte, zbytek zmizí. V single-player módu může sloužit k tomu samému účelu, ovšem spíše se využívá k šíření bacilů. Je-li totiž jeden z bacilů dostatečně nakrmen (sedmkrát), vystřelí nový bacil opačným směrem, než do něj krmíte. Tímto způsobem je možné krmit bacil v blízkosti opravdu velké buňky, vystřelit z něj nového bacila na obrovskou buňku, ta se tímto rozprskne na spoustu malých a ty lze poté jednoduše sesbírat.
+Poslední možností je klávesa "W". Pomocí ní hráč střílí část své buňky do prostoru. To opět plní dvě základní funkce. Buďto tímto "krmíte" někoho dalšího, což je zvlášť výhodné v týmovém módu, neboť je to jedna z cest k získání dominantního postavení týmu. Účinnost je však jen 80 %, tj. přijímající hráč získá pouze 80 % hmoty, kterou vystřelíte, zbytek zmizí. V módu FFA může sloužit k tomu samému účelu, ovšem spíše se využívá k šíření bacilů. Je-li totiž jeden z bacilů dostatečně nakrmen (sedmkrát), vystřelí nový bacil opačným směrem, než do něj krmíte. Tímto způsobem je možné krmit bacil v blízkosti opravdu velké buňky, vystřelit z něj nový bacil na obrovskou buňku, ta se tímto rozprskne na spoustu malých a ty lze poté jednoduše sesbírat.
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
-<div class="imagegallery">
-<li><a href="/img/other/agar-io/feeding-others-with-my-agar.webp"><img src="/img/thumbnails/other/agar-io/feeding-others-with-my-agar.webp" alt="Krmení ostatních vlastní masou pomocí klávesy W v agar.io" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/split-cells-in-agar-io-game.webp"><img src="/img/thumbnails/other/agar-io/split-cells-in-agar-io-game.webp" alt="Rozdělení buňky v agar.io" loading="lazy"></a></li>
-<li><a href="/img/other/agar-io/agar-io-end-of-the-game.webp"><img src="/img/thumbnails/other/agar-io/agar-io-end-of-the-game.webp" alt="Konec jedné FFA agar.io hry spolu se statistikou" loading="lazy"></a></li>
-</div>
+<ul class="image-gallery is-row">
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/feeding-others-with-my-agar.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/feeding-others-with-my-agar.webp" alt="Krmení ostatních vlastní masou pomocí klávesy W v agar.io" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/split-cells-in-agar-io-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/split-cells-in-agar-io-game.webp" alt="Rozdělení buňky v agar.io" loading="lazy"></a></li>
+<li class="is-landscape" style="--r: 1.7766"><a href="/img/other/agar-io/agar-io-end-of-the-game.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="788"><img src="/img/thumbnails/other/agar-io/agar-io-end-of-the-game.webp" alt="Konec jedné FFA agar.io hry spolu se statistikou" loading="lazy"></a></li>
 </ul>
 </article>
 

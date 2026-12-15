@@ -43,12 +43,16 @@ Zadáte-li tyto hodnoty do buněk A2 až A9, musí vám funkce níže vrátit st
 
 ## Výpočet směrodatné odchylky v Excelu a LibreOffice Calc
 
+<div class="table-container" markdown="1">
+
 | Co počítám | Excel (česky) | Excel (anglicky) a LibreOffice Calc |
 |---|---|---|
 | Výběrová směrodatná odchylka | `SMODCH.VÝBĚR.S` | `STDEV.S` |
 | Populační směrodatná odchylka | `SMODCH.P` | `STDEV.P` |
 | Výběrový rozptyl | `VAR.S` | `VAR.S` |
 | Populační rozptyl | `VAR.P` | `VAR.P` |
+
+</div>
 
 LibreOffice používá anglické názvy funkcí i v českém prostředí.
 

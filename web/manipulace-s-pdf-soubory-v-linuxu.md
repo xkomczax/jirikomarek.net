@@ -18,6 +18,8 @@ Všechny nástroje použité v tomto článku nainstalujete v Debianu, Ubuntu a 
 sudo apt install qpdf poppler-utils ghostscript img2pdf mupdf-tools
 ```
 
+<div class="table-container" markdown="1">
+
 | Co potřebuji | Příkaz |
 |---|---|
 | Rozdělit PDF na stránky | `qpdf --split-pages vstup.pdf stranka-%d.pdf` |
@@ -26,6 +28,8 @@ sudo apt install qpdf poppler-utils ghostscript img2pdf mupdf-tools
 | Převést JPG do PDF | `img2pdf *.jpg -o vysledek.pdf` |
 | Zmenšit PDF | `gs` s volbou `-dPDFSETTINGS=/ebook` ([celý příkaz](#jak-zmenšit-pdf)) |
 | Otočit PDF | `qpdf --rotate=+90 vstup.pdf vysledek.pdf` |
+
+</div>
 
 ## Jak rozdělit PDF
 
@@ -89,12 +93,16 @@ gs -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook -dNOPAUSE -dBATCH -dQUIET -sOutputFile
 
 Místo `/ebook` můžete použít jiné nastavení:
 
+<div class="table-container" markdown="1">
+
 | Nastavení | Kvalita a velikost |
 |---|---|
 | `/screen` | nejnižší kvalita, nejmenší velikost (obrázky zhruba 72 dpi) |
 | `/ebook` | střední kvalita, vhodná pro čtení na obrazovce (150 dpi) |
 | `/printer` | vysoká kvalita pro tisk (300 dpi) |
 | `/prepress` | nejvyšší kvalita pro tiskárny (300 dpi, zachování barev) |
+
+</div>
 
 Nejvíce se zmenší dokumenty s obrázky a skeny. PDF složené převážně z textu se zmenší jen málo, někdy se může dokonce zvětšit. Výsledek si proto před smazáním originálu zkontrolujte.
 

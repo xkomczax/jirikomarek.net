@@ -11,12 +11,16 @@ redirect_from:
 
 Krátké návody pro LibreOffice Writer a Calc. Názvy nabídek odpovídají současné české verzi, v závorkách jsou anglické ekvivalenty. V Apache OpenOffice je většina postupů podobná, nabídky se ale mohou jmenovat jinak.
 
+<div class="table-container" markdown="1">
+
 | Zkratka | Co udělá |
 |---|---|
 | Ctrl+Shift+mezerník | nezlomitelná mezera |
 | Ctrl+Shift+- | nezlomitelný spojovník |
 | F11 | panel se styly |
 | Ctrl+Enter | zalomení stránky |
+
+</div>
 
 ## Nezlomitelná mezera v LibreOffice
 

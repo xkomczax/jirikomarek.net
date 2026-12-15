@@ -104,6 +104,21 @@
   padding: 0;
 }
 
+// Short galleries inside articles: all photos in one row at the same height.
+// Phones keep the stacked layout below.
+@media (min-width: 501px) {
+  .image-gallery.is-row {
+    flex-wrap: nowrap;
+    &::after {
+      display: none;
+    }
+    li {
+      flex: var(--r) 1 0;
+      min-width: 0;
+    }
+  }
+}
+
 // Phones: landscapes fill the width, portrait pairs share a row at equal height
 // (--pw is each one's share of the row), a lone portrait is centred at ~2/3 width.
 @media (max-width: 500px) {

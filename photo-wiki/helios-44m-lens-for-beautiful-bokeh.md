@@ -32,11 +32,15 @@ With the sun in or near the frame, expect flares and lower contrast. You can use
 
 ## Helios-44-2 vs 44M: which version to buy
 
+<div class="table-container" markdown="1">
+
 | Version | Aperture control | Good to know |
 |---|---|---|
 | Helios-44-2 | preset ring, fully manual | easiest to adapt; smooth aperture ring is handy for video; 49mm filter thread |
 | Helios-44M | automatic, with an M/A switch | in the M position, it works with any simple adapter; 52mm filter thread |
 | Helios-44M-4 to 44M-7 | automatic, without the switch | newer, some with multi-coating (MC); needs an adapter that presses the aperture pin |
+
+</div>
 
 The optical character is similar, so the condition of the specific lens matters more than the version. There are also copies with other mounts, such as the Helios-44K-4 for Pentax K, and older ones with the M39 thread, so always check the mount before buying.
 
@@ -48,12 +52,16 @@ Some sellers offer a Helios-44-2 with a modified aperture that turns background 
 
 Most Helios-44 lenses have the M42 screw mount, so you need an adapter. It can be cheap because there are no electronics to connect.
 
+<div class="table-container" markdown="1">
+
 | Camera | Adapter |
 |---|---|
 | Mirrorless (Sony E, Canon RF, Nikon Z, Fujifilm X, L-mount, Micro Four Thirds) | simple M42 adapter without glass |
 | Canon EF DSLR | simple M42 adapter; on some full-frame bodies, the mirror can touch the lens when focused to infinity |
 | Pentax K DSLR | M42 to K adapter |
 | Nikon F DSLR | simple adapter without infinity focus, or an adapter with a corrective lens, which lowers image quality |
+
+</div>
 
 For the 44M-4 and later versions, pick an adapter with an inner flange that presses the aperture pin. Otherwise, the lens stays wide open at f/2. An alternative is to buy a lens already converted to your camera's mount.
 
@@ -71,7 +79,7 @@ Before buying, check that:
 ## Helios-44M 58mm f/2 sample photos
 
 <article class="article col col-12 col-t-12">
-<ul class="image-gallery">
+<ul class="image-gallery is-row">
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/helios-44m-gallery/helios-44m-f2-sample-photo-snowdrops.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/helios-44m-gallery/helios-44m-f2-sample-photo-snowdrops.webp" alt="Helios-44M sample image with snowdrops and shallow depth of field" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/helios-44m-gallery/helios-44m-f2-sample-photo-pasqueflower.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/helios-44m-gallery/helios-44m-f2-sample-photo-pasqueflower.webp" alt="Helios-44M sample image with a pasqueflower at f/2 and blurred background" loading="lazy"></a></li>
 <li class="is-landscape" style="--r: 1.5"><a href="/img/wiki/helios-44m-gallery/helios-44m-f2-sample-photo-snowdrops-and-flares.webp" data-lightbox="page-gallery" data-pswp-width="1400" data-pswp-height="933"><img src="/img/thumbnails/wiki/helios-44m-gallery/helios-44m-f2-sample-photo-snowdrops-and-flares.webp" alt="Helios-44M sample image with snowdrops and flares" loading="lazy"></a></li>
