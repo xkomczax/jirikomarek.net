@@ -7,11 +7,11 @@ published: true
 redirect_from: /web/Open_Transport_Tycoon_Deluxe/
 ---
 
-OpenTTD neboli Open Transport Tycoon Deluxe je svobodná (open source) předělávka legendární strategie Transport Tycoon Deluxe. Hra je stále aktivně vyvíjena, je kompletně v češtině, funguje na Windows, macOS i Linuxu a z oficiálního webu ji stáhnete zdarma. V době aktualizace tohoto článku (prosinec 2026) je poslední stabilní verzí 15.3.
+OpenTTD neboli Open Transport Tycoon Deluxe je svobodná (open source) předělávka legendární strategie Transport Tycoon Deluxe. Hra je stále aktivně vyvíjena, je kompletně v češtině, funguje na Windows, macOS i Linuxu a z oficiálního webu ji stáhnete zdarma. V době aktualizace tohoto článku (prosinec 2026) je poslední stabilní verzí 16.0.
 
-<a href="/img/other/openttd/openttd-hlavni-nabidka.webp" data-lightbox="page-gallery" data-pswp-width="1600" data-pswp-height="860"><img src="/img/thumbnails/other/openttd/openttd-hlavni-nabidka.webp" width="1000" height="538" alt="Hlavní nabídka hry OpenTTD ve verzi 15.3"></a>
+<a href="/img/other/openttd/openttd-uvodni-obrazovka.webp" data-lightbox="page-gallery" data-pswp-width="1920" data-pswp-height="1011"><img src="/img/thumbnails/other/openttd/openttd-uvodni-obrazovka.webp" width="1000" height="527" alt="Úvodní obrazovka hry OpenTTD s městem, letištěm, přístavem a železnicí"></a>
 
-*Hlavní nabídka OpenTTD 15.3. Zdroj: [theki, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OpenTTD-15.3-en.png) (GPLv2)*
+*Úvodní obrazovka OpenTTD (starší verze 1.3.3). Zdroj: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OpenTTD-1.3.3-en.png), autoři [OpenTTD](https://www.openttd.org/) a OpenGFX (GPL)*
 
 ## Co je OpenTTD a Transport Tycoon Deluxe
 
