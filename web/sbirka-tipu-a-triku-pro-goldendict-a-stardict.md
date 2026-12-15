@@ -1,29 +1,60 @@
 ---
 layout: post
-title: Sbírka tipů a triků pro GoldenDict a StarDict
-description: Tipy a triky pro svobodné desktopové slovníky GoldenDict a StarDict
+title: "GoldenDict-ng: offline česko-anglický slovník zdarma"
+description: "Jak nainstalovat slovník GoldenDict-ng na Linux, Windows a macOS, kde stáhnout česko-anglický slovník, jak přidat Wikislovník a zapnout výslovnost."
 category: Linux
 published: true
 redirect_from: /web/Sbírka_tipů_a_triků_pro_GoldenDict_a_StarDict/
 ---
 
-GoldenDict a jeho předchůdce StarDict jsou svobodné slovníky, které lze zdarma stáhnout pro Linux či Windows. V obou dvou slovnících lze používat slovníky určené i pro jiné programy, neboť zvládají čtení více formátů souborů se slovníky.
-## Slovníky pro GoldenDict a StarDict
+GoldenDict je svobodný slovníkový program, který po stažení slovníků funguje i bez připojení k internetu. Původní verze se již prakticky nevyvíjí, jejím aktivním pokračovatelem je [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng), dostupný zdarma pro Linux, Windows a macOS.
 
-* [Michal Čihař na svém webu](https://cihar.com/software/slovnik/) nabízí zdarma předkompilované binární soubory Anglicko - Český, Česko - Anglický. Pokud v tomto slovníku něco chybí, můžete to sami přidat na adrese [www.svobodneslovniky.cz](https://www.svobodneslovniky.cz/). Slovník je šířen pod svobodnou licencí GNU FDL. Používáte-li operační systém Linux, konkrétně distribuci Debian, můžete využít i jeho apt repozitář. Tamtéž je k nalezení i český slovník cizích slov
-* Slovníky s menším počtem slov, ale ve velkém počtu různých jazyků, jsou na adrese [dicts.info](https://www.dicts.info/)
-* Wiktionary, sesterský projekt svobodné encyklopedie Wikipedie, je také možné využít.
+StarDict je samostatný, starší program. Jeho formát slovníků se ale rozšířil natolik, že jej umí číst i GoldenDict, a slovníky označené jako "StarDict" tedy můžete bez obav použít.
 
-## Google Translate text-to-speech v GoldenDict v Linuxu
+## Instalace
 
-Jste-li uživatelem operačního systému Linux a chcete-li si nechat vyslovovat text přes dotazy na servery Googlu, zajděte do "Edit" -> "Dictionaries" -> "Programs", přidejte nový pomocí "Add", v položce "Type" vyberte "Audio" a do pole "Command line" vložte
+* **Debian 13 a novější:** `sudo apt install goldendict-ng`
+* **Ostatní linuxové distribuce:** balíček z repozitáře distribuce nebo z Flathubu
+* **Windows a macOS:** instalační soubory, na které odkazuje [oficiální návod k instalaci](https://xiaoyifang.github.io/goldendict-ng/install/)
+
+## Kde stáhnout slovníky
+
+* [Michal Čihař na svém webu](https://cihar.com/software/slovnik/) zpřístupnil anglicko-český a česko-anglický slovník a český slovník cizích slov. Projekt už není udržován, slovníky tedy berte jako archivní.
+* Slovníky s menším počtem slov, ale pro velké množství jazyků, jsou na adrese [dicts.info](https://www.dicts.info/).
+* Wikislovník (Wiktionary) lze připojit přímo v programu, viz níže.
+
+## Jak přidat slovník
+
+1. Stažený slovník rozbalte do složky, například `~/slovniky`. Soubory jednoho slovníku nechte pohromadě.
+2. V programu otevřete "Edit" -> "Dictionaries" -> "Sources" -> "Files" a složku přidejte tlačítkem "Add".
+3. Zaškrtněte "Recursive", máte-li slovníky v podsložkách, a potvrďte. Program si slovníky zaindexuje.
+
+## Wikislovník a Wikipedie
+
+Ve stejném okně se přepněte na záložku pro Wikipedii (MediaWiki) a přidejte adresu wiki, například `https://cs.wiktionary.org/w` pro český nebo `https://en.wiktionary.org/w` pro anglický Wikislovník. Řádek nezapomeňte aktivovat zaškrtnutím. Tento zdroj na rozdíl od stažených slovníků vyžaduje připojení k internetu.
+
+## Překlad označeného textu
+
+Slovo nemusíte do programu opisovat. GoldenDict umí zobrazit překlad slova označeného v jiném programu ve vyskakovacím okně (scan popup). Ve výchozím nastavení jej vyvoláte dvojitým stiskem Ctrl+C, zkratku lze změnit v nastavení. Ve Waylandu mohou být globální klávesové zkratky omezené.
+
+## Výslovnost (text-to-speech)
+
+GoldenDict-ng umí slova předčítat pomocí hlasů, které máte v systému. Převod textu na řeč přidáte ve stejném okně se zdroji slovníků ("Edit" -> "Dictionaries" -> "Sources") na záložce "Text to Speech".
+
+V Linuxu můžete použít také program eSpeak NG, který funguje offline. Nainstalujte jej příkazem
+
+```bash
+sudo apt install espeak-ng
 ```
-bash -c "p=$(echo "%GDWORD%" |sed 's/ /+/g');wget -U Mozilla -q -O - "$@" translate.google.com/translate_tts?ie=UTF-8\&tl=en\&q=$p|mpg123 -"
+
+Poté na záložce "Programs" přidejte nový řádek, jako "Type" vyberte "Audio" a do pole "Command Line" vložte
+
+```bash
+espeak-ng -v en "%GDWORD%"
 ```
-Chcete-li, aby se vám slovíčka předčítala v jiném jazyce, nahraďte ve výše uvedeném textu zkratku pro angličtinu, "en", zkratkou pro jiný jazyk, například "fr" pro francouzštinu, "de" pro němčinu či "nl" pro nizozemštinu. Pro francouzštinu pak takový řádek vypadá
-```
-bash -c "p=$(echo "%GDWORD%" |sed 's/ /+/g');wget -U Mozilla -q -O - "$@" translate.google.com/translate_tts?ie=UTF-8\&tl=fr\&q=$p|mpg123 -"
-```
-Nakonec nezapomeňte, před uložením změn, tyto prográmky aktivovat zaškrtnutím příslušné volby před každým řádkem. Pro běh je nutné mít nainstalovaný wget a mpg123.
+
+Chcete-li slovíčka předčítat v jiném jazyce, nahraďte `en` jinou zkratkou, například `fr` pro francouzštinu, `de` pro němčinu či `nl` pro nizozemštinu. Nakonec nezapomeňte před uložením změn nový řádek aktivovat zaškrtnutím.
+
+Starší návody (včetně předchozí verze tohoto článku) využívaly neoficiální adresu Překladače Google. Na tu se nelze spolehnout, protože může kdykoliv přestat fungovat.
 
 <center><b><a href="../">Přehled technických článků</a></b></center>

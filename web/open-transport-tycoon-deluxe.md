@@ -1,24 +1,80 @@
 ---
 layout: post
-title: Recenze hry OpenTTD (Open Transport Tycoon Deluxe)
-description: Recenze svobodné hry OpenTTD, ve které si hrajete na dopravního magnáta a stavíte koleje, kupujete vlaky a přepravujete zboží z jedné strany mapy na druhou.
+title: "OpenTTD (Open Transport Tycoon Deluxe): recenze a stažení zdarma"
+description: "OpenTTD je svobodný nástupce hry Transport Tycoon Deluxe. Co umí oproti originálu, jak jej zdarma stáhnout, zapnout češtinu, přidat mody a hrát po síti."
 category: Linux
 published: true
 redirect_from: /web/Open_Transport_Tycoon_Deluxe/
 ---
 
-Největší ze simulátorů, Transport Tycoon Deluxe, se dočkal svého open source klonu. A jelikož je to již nějaký ten pátek zpět, kdy byl projekt započat, nyní nese poslední stabilní verze označení 0.5.1 a změn oproti původní hře je opravdu hodně.
+OpenTTD neboli Open Transport Tycoon Deluxe je svobodná (open source) předělávka legendární strategie Transport Tycoon Deluxe. Hra je stále aktivně vyvíjena, je kompletně v češtině, funguje na Windows, macOS i Linuxu a z oficiálního webu ji stáhnete zdarma. V době aktualizace tohoto článku (prosinec 2026) je poslední stabilní verzí 15.3.
 
-Pro ty, kteří by vůbec nevěděli, o jakou hru se jedná, v krátkosti ji představím. Jedná se o klon oblíbené hry, kterou v roce 1995 vydala firma Microprose pod názvem Transport Tycoon Deluxe. Pokud vám ani tohle nic neříká, tak vězte, že se jedná o nejlepší dopravní simulátor, jaký kdy spatřil světlo světa. Můžete v něm budovat železnice napříč celou mapou, rozvíjet silniční síť, stavět letiště a dokonce i milovníci lodí si přijdou na své. Zkrátka doprava se vším všudy.
+## Co je OpenTTD a Transport Tycoon Deluxe
 
-V čem se tedy Open Transport Tycoon Deluxe (OpenTTD) liší od svého vzoru? Na první pohled vám asi přijdou obě hry totožné, ovšem hned po pár minutách pocítíte znatelné rozdíly. Přišla-li vám někdy omezující možnost stavby pouze tří druhů tratí a přišlo-li vám divné to, že elektrické mašinky mohou jezdit po neelektrifikovaných tratích, samozřejmě byly vaše výtky na místě. V OpenTTD je vše ale již vyřešeno a elektrický vláček vám na neelektrifikovanou trať nevjede. Nebojte se, není totiž třeba přestavovat vaše železniční impérium kolejnici po kolejnici, v OpenTTD stačí pouze kliknout na speciální klávesu, jenž předělá všechny tratě nacházející se v jejím poli působnosti z původních na vámi vybrané. Stavěli-li jste někdy šikmou trať, zajisté mi dáte za pravdu, že se jednalo o práci značně pracnou. V OpenTTD jednoduše vyberete šikmou trať a poté táhnete jako u tratí rovných. Také stavba semaforů je nyní hračkou, opět chytnete a táhnete. Semafory se vám automaticky po určitém úseku postaví. Řadíte-li se mezi megalomany a velikost železničních stanic vám v originální hře nikdy nestačila, nemějte obavy. Nyní máte možnost postavit stanici 7x7. Pokud je vám i toto málo, nevěšte hlavu, je možnost další nástupiště dostavět. Navíc se dají nástupiště různě kombinovat, takže váš výsledek může nakonec více než architektonicky propracovanou stavbu připomínat kubistické dílo šíleného umělce. Abychom nestranili jenom železničářům, pro námořníky tu také máme nějakou tu chuťovečku. Nejvíce je asi bude zajímat možnost stavby zdymadel a kanálů na jiné úrovni, než je moře. Všechny piloty naopak zajisté mile překvapí možnost stavby různých velikostí a typů letišť. A z novinek nakonec něco pro všechny - veškeré dopravní prostředky se dají tzv. klonovat, takže stačí jenom klik a máte vlak, loď, automobil či letadlo autentického vzhledu a se stejnou trasou. A až vám dané vozidlo odslouží předem vymezenou dobu, nemusíte jej ručně dávat do šrotu a kupovat nové, výměna totiž probíhá automaticky.
+Pro ty, kteří by vůbec nevěděli, o jakou hru se jedná, ji v krátkosti představím. Transport Tycoon Deluxe vytvořil Chris Sawyer a v roce 1995 jej vydala firma MicroProse. Dostanete na starost dopravní firmu a vaším úkolem je vydělávat přepravou cestujících a zboží. Můžete budovat železnice napříč celou mapou, rozvíjet silniční síť, stavět letiště a dokonce i milovníci lodí si přijdou na své. Zkrátka doprava se vším všudy. Podle mě se jedná o nejlepší dopravní simulátor, jaký kdy spatřil světlo světa.
 
-Z dalších možností, které hra nabízí, nemohu zapomenout na možnost přidání grafiky z dalšího open source klonu Tycoona - TTD Patche. Grafiku si také můžete přidávat vlastní či použít opravdu téměř nevyčerpatelnou sbírku nacházející se na Internetu. Další, co jistě zaujme, je zvýšená inteligence soupeřů nebo nový generátor náhodných map, kde máte ještě před vygenerováním možnost nastavit proporce mapy. Jednou z voleb při zmiňovaném generování je i velikost mapy, kde si můžete vybrat od miniaturních 64x64 až po obrovskou 2048x2048. Velikost map není jediné, v čem by hra přestala oproti originálu omezovat. Také města se již mohou rozrůstat do zrůdných rozměrů. Původní omezení vozidel obsažené v originálu hry je taktéž pryč, takže nemusíte mít obavy z toho, že by vám náhodou došly dopravní prostředky na rozvoz všeho možného. Co by ale takového hráče v dnešní době Internetu zajímalo, je určitě možnost hraní po síti či přímo po Internetu. V tomto ohledu hra rozhodně nezaostává, zahrát si můžete společně s dalšími sedmi kamarády či využít jeden z veřejných serverů, které najdete přímo ve hře, není tedy nutné dále nic vyhledávat. Jednoduše kliknete a hrajete. Nejste-li zdatnými angličtináři, také o nic nepřicházíte, neboť hra je kompletně lokalizována, a to nejen do češtiny, ale i do spousty jiných světových jazyků.
+OpenTTD zachovává vzhled i princip originálu, ale odstraňuje spoustu jeho omezení.
 
-Hra jako taková má rozhodně co nabídnout, ale do budoucna to není vše. V plánu je možnost stavby šikmých silnic, tramvají, metra, nové prostředí (cizí planeta) a mnoho dalšího. Stačí si přečíst fórum a určitě budete mile potěšeni dynamičností vývoje. Jediné, co lze hře v současnosti vytknout, je nutnost použití staré grafiky. Ke spuštění proto potřebujete originální hru (naštěstí je k nalezení na mnoha místech Internetu a byla prohlášena za tzv. abandonware). Na nové, a nutno podotknout, že mnohonásobně dokonalejší, grafice se také intenzivně pracuje, ostatně jako téměř na všem. Dynamičnost vývoje dokazuje mimojiné také to, že 27. února 2007 byla vydána stabilní verze 0.5.0 a po necelém měsíci a půl už přišla na svět další stabilní verze, a to 0.5.1.
+## Čím se OpenTTD liší od originálu
+
+Na první pohled vám asi obě hry přijdou totožné, ovšem po pár minutách pocítíte znatelné rozdíly.
+
+### Železnice
+
+* **Elektrifikované tratě:** elektrická lokomotiva už vám na neelektrifikovanou trať nevjede. Stávající tratě přitom nemusíte přestavovat kolejnici po kolejnici, stačí použít nástroj pro přestavbu a označit oblast.
+* **Pohodlnější stavba:** tratě všech směrů, včetně šikmých, stavíte jednoduchým tažením myši. Stejně tak semafory, které se rozmístí automaticky v pravidelných rozestupech.
+* **Velké stanice:** stanice mohou být mnohem větší než v originálu, lze je dodatečně rozšiřovat a nástupiště různě kombinovat. Výsledek tak může namísto architektonicky propracované stavby připomínat kubistické dílo šíleného umělce.
+
+### Lodě, letadla a silnice
+
+* **Plavební kanály a zdymadla** umožňují lodní dopravu i mimo úroveň moře.
+* **Více typů letišť** od malých až po mezikontinentální.
+* **Tramvaje**, které v původní hře chyběly. Vozidla k nim přidáte pomocí rozšíření.
+
+### Správa firmy a mapa
+
+* **Klonování vozidel:** jedním kliknutím vytvoříte stejný vlak, loď, automobil či letadlo včetně trasy.
+* **Automatická obnova:** dosluhující vozidla se mohou vyměňovat sama.
+* **Obrovské mapy:** od miniaturních 64×64 až po 4096×4096 polí, navíc nemusí být čtvercové.
+* **Generátor map** s nastavitelným terénem, množstvím vody, měst a průmyslu.
+* **Distribuce nákladu:** cestující a zboží mohou volitelně mít konkrétní cíl, což hru výrazně ztíží.
+
+## Jak stáhnout OpenTTD zdarma
+
+Nejjednodušší je stáhnout hru z [oficiálního webu OpenTTD](https://www.openttd.org/downloads/openttd-releases/latest), kde jsou zdarma verze pro Windows, macOS i Linux. V Debianu a Ubuntu ji můžete nainstalovat také z repozitáře, ovšem pravděpodobně ve starší verzi:
+
+```bash
+sudo apt install openttd
+```
+
+Hru najdete i na [Steamu](https://store.steampowered.com/app/1536610/OpenTTD/) a GOG. Tam se ovšem nabízí společně s placeným Transport Tycoon Deluxe, takže chcete-li hrát zdarma, použijte oficiální web.
+
+### Potřebuji původní hru?
+
+Ne. Dříve byla k hraní nutná data z originálu, dnes existují svobodné náhrady: grafika OpenGFX, zvuky OpenSFX a hudba OpenMSX. Základní grafiku vám hra nabídne ke stažení při prvním spuštění. Vlastníte-li původní Transport Tycoon Deluxe, můžete použít i jeho grafiku a zvuky.
+
+### Jak zapnout češtinu
+
+OpenTTD je přeložen do češtiny i desítek dalších jazyků. Nespustí-li se rovnou česky, změníte jazyk v hlavní nabídce v nastavení hry ("Game Options"), kde vyberete položku "Čeština".
+
+## Mody, NewGRF a JGR Patch Pack
+
+Rozšíření se ve světě OpenTTD nazývají NewGRF. Přidávají nové vlaky, budovy, průmysl, stanice či celé grafické sady. Nemusíte je hledat po internetu, protože z hlavní nabídky vede odkaz na online obsah, kde si vybrané doplňky stáhnete přímo ve hře. Najdete tam také scénáře, výškové mapy a počítačové protihráče. Stažený NewGRF je nutné ještě aktivovat v jeho nastavení, nejlépe před začátkem nové hry.
+
+Zkušenějším hráčům doporučuji podívat se i na [JGR Patch Pack](https://github.com/JGRennison/OpenTTD-patches). Jedná se o upravenou verzi OpenTTD s množstvím funkcí navíc, zejména pro řízení vlaků a jízdní řády.
+
+## Hra po síti
+
+Hrát můžete po lokální síti i po internetu, a to až s 15 firmami na jedné mapě. Jednu firmu navíc může řídit více hráčů společně. Veřejné servery najdete přímo ve hře v nabídce pro více hráčů. Všichni hráči na serveru musí mít stejnou verzi hry.
+
+## Verdikt
+
+Oproti době, kdy jsem tuto recenzi psal poprvé, zmizela jediná velká výtka, kterou jsem ke hře měl, tedy závislost na grafice z originálu. Chybí snad jen šikmé silnice a metro. Máte-li rádi budovatelské strategie a nevadí vám retro vzhled, není důvod OpenTTD nevyzkoušet. Jen počítejte s tím, že vám u něj uteče večer.
+
+## Odkazy
 
 * Domovská stránka hry: [www.openttd.org](https://www.openttd.org/)
-* Hra ke stažení: [Stabilní verze](https://www.openttd.org/downloads/openttd-releases/latest)
-* Chris Sawyer, autor původního Tycoona: [www.chrissawyer.com](http://www.chrissawyergames.com/)
+* [OpenTTD ke stažení (poslední stabilní verze)](https://www.openttd.org/downloads/openttd-releases/latest)
+* Chris Sawyer, autor původního Transport Tycoonu: [www.chrissawyergames.com](http://www.chrissawyergames.com/)
 
 <center><b><a href="../">Přehled technických článků</a></b></center>

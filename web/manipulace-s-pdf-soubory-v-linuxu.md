@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Manipulace s PDF v Linuxu: rozdělení, spojení, zmenšení a otočení PDF"
-description: Jak v Linuxu z příkazové řádky provést rozdělení PDF, spojení PDF, zmenšení PDF, otočení a rozřezání PDF souborů.
+title: "Jak v Linuxu rozdělit, spojit, zmenšit a otočit PDF + převod JPG do PDF"
+description: "Rozdělit PDF, spojit PDF, zmenšit PDF nebo převést JPG do PDF v Linuxu zdarma a offline. Hotové příkazy qpdf, pdfunite, Ghostscript a img2pdf + PDFsam."
 category: Linux
 published: true
 redirect_from: 
@@ -10,69 +10,124 @@ redirect_from:
 - /web/male-programky-v-linuxu/
 ---
 
-Občas se stane, že odněkud seženeme PDF soubor, který je nějakým způsobem pro nás nepoužitelný. Leží například otočený na bok o 90°, jde o nascanovanou dvoustranu nebo se jedná o několik PDF souborů, které bychom chtěli spojit do jednoho či naopak bychom chtěli jeden soubor rozdělit na více. O tom všem je tento návod.
+Potřebujete rozdělit PDF na jednotlivé stránky, spojit několik souborů do jednoho, zmenšit jeho velikost nebo otočit naskenovanou stránku? V Linuxu to zvládnete jedním příkazem, zdarma a bez nahrávání dokumentů na cizí server, což se hodí zejména u smluv, faktur a dalších citlivých souborů.
 
-## Otočení PDF souboru
-
-První co si ukážeme je rotace PDF souboru. K tomu slouží utilitka "pdf90", respektive "pdf180" a "pdf270", které jsou součástí balíčku "pdfjam". Manuálovou stránku najdeme on-line například [zde](https://linux.die.net/man/1/pdf90). Použití je následovné:
+Všechny nástroje použité v tomto článku nainstalujete v Debianu, Ubuntu a odvozených distribucích příkazem:
 
 ```bash
-pdf90 --suffix '-otoceno' --batch soubor.pdf
+sudo apt install qpdf poppler-utils ghostscript img2pdf mupdf-tools
 ```
 
-, což otočí "soubor.pdf" o 90° a přidá za název koncovku "otoceno", tudíž se soubor bude jmenovat "soubor-otoceno.pdf". Lze použít pro více souborů. Utilitky "pdf180" a "pdf270" fungují naprosto shodně.
+| Co potřebuji | Příkaz |
+|---|---|
+| Rozdělit PDF na stránky | `qpdf --split-pages vstup.pdf stranka-%d.pdf` |
+| Vybrat stránky 3 až 7 | `qpdf vstup.pdf --pages . 3-7 -- vyber.pdf` |
+| Spojit PDF | `pdfunite prvni.pdf druhy.pdf vysledek.pdf` |
+| Převést JPG do PDF | `img2pdf *.jpg -o vysledek.pdf` |
+| Zmenšit PDF | `gs` s volbou `-dPDFSETTINGS=/ebook` ([celý příkaz](#jak-zmenšit-pdf)) |
+| Otočit PDF | `qpdf --rotate=+90 vstup.pdf vysledek.pdf` |
 
-## Rozřezání stránek v PDF
+## Jak rozdělit PDF
 
-Máme-li (například) nascanovanou dvojstranu knihy a my chceme, aby byla vždy jedna strana po druhé, použijeme program Briss. Jedná se o malý program napsaný v jazyce Java, stačí jej tedy [stáhnout](https://sourceforge.net/projects/briss/files/), rozbalit a máme-li nainstalovanou v systému Javu, v příkazové řádce zadáme
+Rozdělení PDF na jednotlivé stránky provede příkaz:
 
 ```bash
-java -jar briss-X.X.X.jar
+qpdf --split-pages vstup.pdf stranka-%d.pdf
 ```
 
-, kde "X.X.X" je číslo verze a program se spustí. Z hlavního menu vybereme "File" -> "Load File" -> vybereme požadovaný soubor -> zobrazí se nám dotaz které stránky chceme z výběru vyloučit (dáme "Cancel" chceme-li zpracovat celý soubor) a už se nám ukáže celý soubor nakopírovaný ve vrstvách na jednu či pár stran. Na každé straně vybereme, co má být první a co druhá stránka (označujeme modrým čtvercem, se kterým se dá hýbat za tmavé rohové části. Nové se vytváří prostým tažením levého tlačítka myši po požadované ploše. Stránka se maže kliknutím levého tlačítka myši na příslušný čtverec a výběrem požadované akce). Pak stačí dát "Action" -> "Crop PDF" (či "Action" -> "Preview" nejsme-li si výsledkem příliš jisti) a zobrazí se nám destinace k uložení. Tím máme soubor rozdělen tak, že každá fyzická stránka v knize je jedna strana v novém souboru.
+Vzniknou soubory `stranka-1.pdf`, `stranka-2.pdf` a tak dále. U delších dokumentů se čísla doplní nulami, takže soubory zůstanou správně seřazené. Chcete-li soubor rozdělit po více stránkách, například po pěti, použijte `--split-pages=5`.
 
-## Rozdělování a spojování PDF souborů
-
-K rozdělování či spojování více PDF souborů slouží program [PdfSam](https://pdfsam.org/). Tento program je k dispozici k instalaci minimálně v distribucích Debian a Ubuntu, předpokládám že problém s ním nebude ani v jiných distribucích. Po spuštění programu s nám ukáže klasická obrazovka, kde v levé části klikneme na "Split" (chceme-li rozdělovat), v pravé části okna klikneme na "Add", vybereme soubor který chceme rozdělit, poté v sekci "Split options" vybereme jak chceme soubor rozdělit, níže vybereme kam jej máme uložit a v jakém formátu (plus další nastavení) a pak stačí kliknout na "Run" a výsledek je hotov. Spojování je obdobné: v levé části klikneme na "Merge/Extract", v pravé části klikneme na "Add" a přidáme soubory které chceme sloučit, poté je dáme do pořadí v jakém je chceme spojit a poté, co máme nastaveno vše potřebné klikneme na "Run". Toť vše :-)
-
-## Zmenšení velikosti PDF souboru
-
-Dostaneme-li soubor v pdf, jehož velikost potřebujeme zmenšit (aby jej bylo možné vložit na transportní médium, šel otevřít ve čtečce, ...), můžeme na to použít následující příkaz programu Ghostscript
+Potřebujete-li z PDF vybrat pouze některé stránky, vypište je:
 
 ```bash
-gs -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=nastaveni -sOutputFile=vysledny-soubor.pdf puvodni-soubor.pdf
+qpdf vstup.pdf --pages . 1,3-7,10 -- vyber.pdf
 ```
-, kde místo "nastaveni" zadáte některý z následujících možností (bez uvozovek)
+
+Tečka zastupuje vstupní soubor. Původní PDF zůstane beze změny.
+
+## Jak spojit PDF soubory
+
+Nejjednodušší je příkaz `pdfunite`. Soubory se spojí v pořadí, v jakém je napíšete, a poslední v řadě je název výsledku:
 
 ```bash
-"/screen" - nejnižší kvalita, nejmenší velikost
-"/ebook" - střední kvalita, střední velikost
-"/printer" nebo "/prepress" - nejvyšší kvalita, největší velikost
+pdfunite prvni.pdf druhy.pdf treti.pdf vysledek.pdf
 ```
 
-a místo "vysledny-soubor.pdf" a "puvodni-soubor.pdf" jméno, které má nést výsledný soubor, respektive které již nese zdrojový soubor.
+Pozor, uvedete-li na posledním místě existující soubor, bude přepsán.
 
-## Vytvoření PDF souboru z JPG obrázků
-
-Chceme-li vytvořit PDF soubor z obrázků ve formátu JPG, stačí k tomu jednoduchá utilitika convert z balíčku ImageMagick. Pokud tento balíček ještě nemáte nainstalovaný na počítači, proveďte jeho instalaci, například v Debianu pod rootem pomocí příkazu
+Chcete-li z každého souboru použít jen určité stránky, poslouží opět `qpdf`:
 
 ```bash
-apt-get install imagemagick
+qpdf --empty --pages prvni.pdf 1-3 druhy.pdf 5 -- vysledek.pdf
 ```
 
-Poté už použijte jeho utilitu convert
+## Převod JPG do PDF
+
+Na převod obrázků do PDF použijte `img2pdf`. Obrázky vloží do dokumentu beze ztráty kvality a bez zbytečného nárůstu velikosti:
 
 ```bash
-convert *.jpg vysledny-soubor.pdf
+img2pdf *.jpg -o vysledek.pdf
 ```
 
-, kdy program convert vezme všechny souboru s příponou .jpg z aktuální složky a vytvoří z něj vysledny-soubor.pdf, který je již v PDF formátu. Pomocí convert však lze spojovat i pouze vybrané obrázky. V tom případě je nutno je vypsat všechny, například
+Obrázky se seřadí podle názvu. Vlastní pořadí určíte tím, že je vypíšete:
 
 ```bash
-convert obrazek-1.jpg obrazek-2.jpg obrazek-3.jpg vysledny-soubor.pdf
+img2pdf obrazek-1.jpg obrazek-2.jpg obrazek-3.jpg -o vysledek.pdf
 ```
 
-Daný příkaz vytvoří vysledny-soubor.pdf pouze ze tří vyjmenovaných souborů
+Mají-li být stránky ve formátu A4, přidejte `--pagesize A4`.
+
+Alternativou je ImageMagick s příkazem `magick *.jpg vysledek.pdf` (ve starších verzích `convert`). Ten ale obrázky znovu komprimuje a v některých distribucích má z bezpečnostních důvodů zápis do PDF zakázaný. Poznáte to podle chybové hlášky "not allowed by the security policy".
+
+## Jak zmenšit PDF
+
+Je-li soubor příliš velký například na odeslání e-mailem, zmenšete jej pomocí programu Ghostscript:
+
+```bash
+gs -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook -dNOPAUSE -dBATCH -dQUIET -sOutputFile=vysledek.pdf vstup.pdf
+```
+
+Místo `/ebook` můžete použít jiné nastavení:
+
+| Nastavení | Kvalita a velikost |
+|---|---|
+| `/screen` | nejnižší kvalita, nejmenší velikost (obrázky zhruba 72 dpi) |
+| `/ebook` | střední kvalita, vhodná pro čtení na obrazovce (150 dpi) |
+| `/printer` | vysoká kvalita pro tisk (300 dpi) |
+| `/prepress` | nejvyšší kvalita pro tiskárny (300 dpi, zachování barev) |
+
+Nejvíce se zmenší dokumenty s obrázky a skeny. PDF složené převážně z textu se zmenší jen málo, někdy se může dokonce zvětšit. Výsledek si proto před smazáním originálu zkontrolujte.
+
+## Jak otočit PDF
+
+Všechny stránky otočíte o 90° po směru hodinových ručiček takto:
+
+```bash
+qpdf --rotate=+90 vstup.pdf vysledek.pdf
+```
+
+Pro otočení na druhou stranu použijte `-90`, pro otočení vzhůru nohama `+180`. Chcete-li otočit pouze některé stránky, připište je za dvojtečku:
+
+```bash
+qpdf --rotate=+90:2-4 vstup.pdf vysledek.pdf
+```
+
+Dříve používané příkazy `pdf90`, `pdf180` a `pdf270` z balíčku pdfjam už v jeho současných verzích nejsou.
+
+## Rozřezání naskenované dvoustrany
+
+Máte-li naskenovanou knihu tak, že je na každé stránce PDF celá dvoustrana, rozřízněte ji svisle na poloviny:
+
+```bash
+mutool poster -x 2 sken.pdf rozdeleno.pdf
+```
+
+Každá polovina se stane samostatnou stránkou. Příkaz řeže přesně uprostřed, takže funguje nejlépe u rovně naskenovaných dokumentů.
+
+## PDFsam: rozdělení a spojení PDF bez příkazové řádky
+
+Dáváte-li přednost grafickému prostředí, vyzkoušejte [PDFsam Basic](https://pdfsam.org/download-pdfsam-basic/). Je zdarma a umí PDF spojovat, rozdělovat, otáčet i vybírat z něj stránky. Na webu najdete balíček .deb pro Debian a Ubuntu a také archiv pro ostatní distribuce. Verze v repozitářích bývá výrazně starší.
+
+Po spuštění vyberte na úvodní obrazovce požadovanou funkci, například "Merge" pro spojení nebo "Split" pro rozdělení, přetáhněte do okna soubory, nastavte cíl a klikněte na "Run".
 
 <center><b><a href="../">Přehled technických článků</a></b></center>

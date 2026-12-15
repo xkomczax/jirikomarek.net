@@ -1,67 +1,95 @@
 ---
 layout: post
-title: Jak na VirtualBox a Debian 64bit na laptopu Lenovo T520
-description: Návod na instalaci Debianu 64bit ve VirtualBoxu na hostitelském počítači s Debianem 64bit.
+title: "VirtualBox v Debianu: instalace, Guest Additions a sdílené složky"
+description: "Návod na VirtualBox 7 v Debianu: instalace z repozitáře Oracle, Extension Pack, Guest Additions, sdílené složky a povolení VT-x v BIOSu."
 category: Linux
 published: true
 redirect_from: /web/VirtualBox_a_Debian_64bit_na_laptopu_Lenovo_T520/
 ---
 
-Tento článek se zabývá instalací Debianu 64bit ve VirtualBoxu na hostitelském počítači s Debianem 64bit. Zajímá-li vás instalace Windows 7 na hostitelský počítač s Debianem, [přejděte na daný článek](/web/virtualbox-a-windows-7/).
+Tento článek popisuje instalaci VirtualBoxu na počítači s Debianem (hostitel) a spuštění Debianu ve virtuálním počítači (host). Zajímá-li vás instalace Windows 7 do virtuálního počítače, [přejděte na daný článek](/web/virtualbox-a-windows-7/).
 
-## Instalace VirtualBoxu
+## Instalace VirtualBoxu v Debianu
 
-Jako první si nainstalujeme samotný VirtualBox. V Debianu k tomu slouží příkaz pod rootem
+VirtualBox není součástí repozitářů stabilního Debianu. Nainstalujte jej proto z repozitáře společnosti Oracle. Nejdříve přidejte její klíč:
+
+```bash
+sudo apt install wget gnupg
+wget -O- https://www.virtualbox.org/download/oracle_vbox_2016.asc | sudo gpg --yes --dearmor --output /usr/share/keyrings/oracle-virtualbox-2016.gpg
 ```
-apt-get install virtualbox
+
+Poté přidejte repozitář. Příklad platí pro Debian 13 (Trixie), u jiné verze změňte její název:
+
+```bash
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/oracle-virtualbox-2016.gpg] https://download.virtualbox.org/virtualbox/debian trixie contrib" | sudo tee /etc/apt/sources.list.d/virtualbox.list
 ```
-Po nainstalování může VirtualBox začít protestovat, že nejsou nainstalované hlavičkové soubory a Dynamic Kernel Module Support Framework. To lze vyřešit pod rootem provedením příkazu
+
+A nakonec VirtualBox nainstalujte společně s hlavičkovými soubory jádra, které potřebuje k sestavení svých modulů:
+
+```bash
+sudo apt update
+sudo apt install linux-headers-amd64 dkms virtualbox-7.2
 ```
-apt-get install linux-headers-$(uname -r|sed 's,[^-]*-[^-]*-,,')
-```
-Nyní můžete spustit již jako obyčejný uživatel VirtualBox.
+
+Aktuální verzi a instalační balíčky pro další distribuce najdete na [webu VirtualBoxu](https://www.virtualbox.org/wiki/Linux_Downloads). Máte-li zapnutý Secure Boot, může být nutné moduly jádra podepsat, jinak se nenačtou.
+
+VirtualBox poté spouštějte jako běžný uživatel, nikoliv jako root.
+
+### Extension Pack
+
+Rozšiřující balíček Extension Pack přidává některé funkce navíc, ale má jinou licenci než samotný VirtualBox. Zdarma je pro osobní použití a výuku, ve firmě k němu potřebujete placenou licenci. Pro postup v tomto článku jej nepotřebujete.
+
 ## Vytvoření nového virtuálního počítače
 
-Po úspěšném nainstalování a spuštění se zobrazí úvodní obrazovka VirtualBoxu, ve které kliknete na "Nový"("New"), čímž se spustí průvodce přidáním virtuálních počítačů. Pro svůj počítač si vyberete jméno, zvolíte některou z nabízených možností o jaký operační systém se jedná (známější operační systémy a Linuxové distribuce jsou ve výběru zahrnuty), zadáte kolik chcete vyhradit operační paměti a místa na disku a tento virtuální disk vytvoříte. Poté nově vytvořený počítač spustíte a ten se vás zeptá na obraz, ze kterého má běžet. Tady si zvolíte iso vaší oblíbené Linuxové distribuce či jiný obraz disku a poté již pokračujete v běžné činnosti vybraného operačního systému
-## 64bit systém na laptopech Lenovo
+V úvodní obrazovce VirtualBoxu klikněte na "Nový" ("New"), čímž spustíte průvodce. Vyberte jméno počítače, instalační obraz ISO, typ operačního systému a určete, kolik operační paměti, procesorů a místa na disku chcete vyhradit. Poté počítač spusťte a pokračujte v běžné instalaci vybraného systému.
 
-Pokud budete chtít v laptopech Lenovo s 64bit procesorem spouštět ve VirtualBoxu (či jiném virtualizačním nástroji jako je KVM, QEMU či VMware), musíte nejdříve povolit tuto možnost v BIOSu. Po zapnutí PC zmáčkněte modré "ThinkVantage" tlačítko, vyberte z nabídnutého seznamu přechod do BIOSu, tady vyberte "Config" -> "CPU" -> "VT-mode" -> "enabled". Poté zadejte "Save & Exit" a po restartování počítače a spuštění operačního systému bude VirtualBox schopen virtualizovat i 64bitové systémy.
-## Vytvoření sdílených složek
+## Povolení virtualizace (VT-x, AMD-V) v BIOSu
 
-Pro přenos souborů mezi hostitelských a virtuálním počítačem slouží ve VirtualBoxu sdílené složky. Pro jejich používání je třeba nejprve doinstalovat "Přídavky pro hosta"("Guest Additions"). Nejprve však musíme v hostitelském počítači nainstalovat potřebné balíčky přes
-```
-apt-get install build-essential module-assistant
-```
-pod rootem, případně pokud ještě nemáme nainstalované hlavičkové soubory, můžeme je nainstalovat pomocí příkazu výše či pomocí
-```
-m-a prepare
-```
-Poté nainstalujeme "Přídavky pro hosta"("Guest Additions") ve spuštěném virtuálním počítači v nástrojové liště VirtualBoxu kliknutím na "Zařízení"("Devices") -> "Instalovat Přídavky pro hosta..."("Install Guest Additions..."). Tím se stáhne cca. 50MB obraz, který následně ve virtuálním počítači připojíme příkazem
-```
-mount /media/cdrom
-```
-Poté spustíme příkaz
-```
-sh /media/cdrom/VBoxLinuxAdditions.run
-```
-, čímž spustíme vlastní instalaci Guest Additions a pokračujeme podle instrukcí na obrazovce. Po nainstalování Guest Additions vybereme v nástrojové liště VirtualBoxu "Zařízení"("Devices")-> "Nastavení sdílené složky..."("Shared Folders Settings..."), u položky "Složky počítače("Machine folders") klikneme na tlačítko pluska, kterým přidáme sdílenou složku, tady vybereme složku v hostitelském počítači, kterou chceme použít jako sdílenou, můžeme ještě navíc změnit jméno či zatrhnout jednu z nabízených voleb a klikneme na "OK". Poté provedeme ve virtuálním počítači příkaz, který se zobrazoval jako nápověda již při vytváření sdílené složky
-```
-mount -t vboxsf JMENO /CESTA-KE-SLOZCE
-```
-, kde JMENO je jméno, které jsme zadali při vytváření (pokud jste nic nezadávali, složka se jmenuje stejně jako složka na hostitelském počítači) a /CESTA-KE-SLOZCE je cesta ke složce v hostitelském počítači. Takže například
-```
-mount -t vboxsf sdilena /home/pepa/sdilena
-```
-Tím se připojí do složky téhož jména vybraná složka. Pozor! Složku si napřed v místě, kde chcete aby se připojila, musíte ručně vytvořit. Můžete použít příkaz
-```
-mkdir JMENO-SLOZKY
-```
-, takže v příkladu, který jsem uváděl, bych zadal příkaz
-```
-mkdir sdilena
-```
-## Přetažení minipanelu ve virtuálním počítači na vrch obrazovky
+Současný VirtualBox vyžaduje, aby měl procesor zapnutou hardwarovou virtualizaci. Na novějších počítačích bývá povolena, na starších ji možná budete muset zapnout.
 
-Používáte-li některý z počítačů ve VirtualBoxu v celoobrazovkovém (fulscreen) režimu, možná vám nevyhovuje umístění minipanelu sloužící k vyvolání nabídky VirtualBoxu, které je ve výchozím nastavení dole, pod systémovou lištou. Sám jsem občas při výběru okna jiného programu omylem tuto lištu vyvolal a po kliknutí jsem udělal jinou akci než aktivaci vybraného okna. Tento panel lze přesunout nahoru z hlavního menu VirtualBoxu "Počítač"("Computer") -> "Nastavení"("Settings") -> "Uživatelské rozhraní"("User interface") -> "Pokročilé"("Advanced") -> zaškrtnout volbu "Malá nástrojová lišta"("Mini ToolBar"): "Zobrazit nahoře na obrazovce"("Show At Top Of Screen").
+Na laptopu Lenovo T520 zmáčkněte po zapnutí modré tlačítko "ThinkVantage", přejděte do BIOSu a vyberte "Config" -> "CPU" -> "Intel (R) Virtualization Technology" -> "Enabled". Změnu uložte pomocí "Save & Exit". U jiných počítačů hledejte v BIOSu/UEFI položky jako "Intel VT-x", "Virtualization Technology" nebo "SVM Mode" (AMD).
+
+## Instalace Guest Additions
+
+"Přídavky pro hosta" ("Guest Additions") přidají do virtuálního počítače sdílené složky, společnou schránku a přizpůsobení rozlišení. Následující příkazy spouštějte **ve virtuálním počítači**, nikoliv v hostitelském.
+
+Nejprve nainstalujte balíčky potřebné k sestavení modulů:
+
+```bash
+sudo apt install build-essential dkms linux-headers-$(uname -r)
+```
+
+V nabídce okna s virtuálním počítačem klikněte na "Zařízení" ("Devices") -> "Vložit obraz CD disku s přídavky pro hosta" ("Insert Guest Additions CD image"). Nepřipojí-li se obraz sám, připojte jej a spusťte instalaci:
+
+```bash
+sudo mount /dev/cdrom /mnt
+sudo sh /mnt/VBoxLinuxAdditions.run
+```
+
+Po dokončení virtuální počítač restartujte.
+
+## Sdílené složky
+
+1. V nabídce okna s virtuálním počítačem zvolte "Zařízení" ("Devices") -> "Sdílené složky" ("Shared Folders") a otevřete jejich nastavení.
+2. Tlačítkem plus přidejte složku z hostitelského počítače a pojmenujte ji, například "sdilena".
+3. Zaškrtněte automatické připojení ("Auto-mount") a trvalé nastavení ("Make Permanent").
+4. Ve virtuálním počítači přidejte svého uživatele do skupiny `vboxsf` a počítač restartujte:
+
+```bash
+sudo usermod -aG vboxsf $USER
+```
+
+Složka se poté objeví jako `/media/sf_sdilena`.
+
+Chcete-li ji připojit jinam, udělejte to ručně. První parametr je jméno zadané ve VirtualBoxu, druhý je složka **ve virtuálním počítači**, která už musí existovat:
+
+```bash
+mkdir ~/sdilena
+sudo mount -t vboxsf -o uid=$(id -u),gid=$(id -g) sdilena ~/sdilena
+```
+
+## Přesunutí minipanelu na horní okraj obrazovky
+
+Používáte-li virtuální počítač v celoobrazovkovém (fullscreen) režimu, možná vám nevyhovuje umístění minipanelu s nabídkou VirtualBoxu, který je ve výchozím nastavení dole. Sám jsem jej při výběru okna jiného programu občas omylem vyvolal. Nahoru jej přesunete v nastavení virtuálního počítače v části "Uživatelské rozhraní" ("User Interface"), kde u volby "Malá nástrojová lišta" ("Mini ToolBar") zaškrtnete zobrazení nahoře na obrazovce ("Show at Top of Screen").
 
 <center><b><a href="../">Přehled technických článků</a></b></center>
