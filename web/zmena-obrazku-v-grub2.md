@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "Jak změnit pozadí GRUB2: obrázek, barvy, themes a Grub Customizer"
 description: "Změna obrázku na pozadí zavaděče GRUB2 přes /etc/default/grub, nastavení barev nabídky, instalace GRUB themes a grafický nástroj Grub Customizer."
 category: Linux

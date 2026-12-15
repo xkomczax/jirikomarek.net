@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "Editace ID3 tagů MP3 v Linuxu: alternativy k Mp3tag"
 description: "Jak v Linuxu upravit ID3 tagy u MP3 i tagy souborů FLAC a OGG. Programy Kid3, Picard, puddletag, EasyTAG, Ex Falso a eyeD3 jako alternativa k Mp3tag."
 category: Linux

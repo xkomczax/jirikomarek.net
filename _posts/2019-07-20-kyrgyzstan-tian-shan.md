@@ -1,7 +1,8 @@
 ---
 layout:   post
-title:    "Tian Shan expedition: two weeks in the mountains of Kyrgyzstan"
+title:    "Kyrgyzstan mountains: a two-week Tian Shan trekking expedition"
 description: "A two-week trekking expedition in the Tian Shan, Kyrgyzstan: the Ak-Suu valley, the Ontor Glacier, the Aylanysh Pass, the Boz-Uchuk lakes, and storms over Issyk-Kul."
+last_modified_at: 2026-12-15 12:00:00 +0000
 date:     2019-07-20 12:00:00 +0000
 image:    /img/previews/kyrgyzstan-tian-shan-2019.webp
 redirect_from:
@@ -13,6 +14,8 @@ redirect_from:
 I had seen big mountains before, but nothing had prepared me for the majesty of Kyrgyzstan's Tian Shan. Valleys so wide and ridges so long that distances stop making sense: a slope that looks like an hour's walk takes the whole afternoon, and a peak you hoped to reach by evening is still waiting for you days later.
 
 The expedition started just above Ak-Suu, a village on the edge of the mountains also known by its old Russian name, Teploklyuchenka. For the next two weeks we walked up the Ak-Suu valley, over the Aylanysh Pass, down past the Boz-Uchuk lakes, and finally into the Jergez valley. That made about 100 kilometers, thousands of meters of climbing, and a high point not far below 4,000 meters. The weather changed almost every hour: a curse for the hiker, but a blessing for the photographer.
+
+Looking for facts rather than a story? Skip to [the mountain ranges of Kyrgyzstan](#mountain-ranges-in-kyrgyzstan).
 
 ## Up the Ak-Suu valley
 The first days followed the Ak-Suu river upstream, deep into the Teploklyuchenka Game Reserve. We washed our clothes in the river, tried riding the shepherds' horses, waited out our first storm crouched under a big boulder, and spent the night on a pasture shared with cows and horses.
@@ -89,6 +92,28 @@ Those storms over the enormous valleys are what I remember most. That, and how s
 **Tian Shan meaning.** The name means *Mountains of Heaven* or *Heavenly Mountains* (also Tengir-Too or Tengri Tagh; *Тянь-Шань* in Russian). With peaks above 7,000 meters, it is one of the highest mountain ranges in the world. The highest point, Jengish Chokusu (Pik Pobedy, *Пик Победы*), reaches 7,439 meters on the Kyrgyz-Chinese border.
 
 **Nature and climate.** The valleys and forests are home to the Siberian ibex, wild mountain sheep, and the endangered snow leopard. The range has an alpine climate, and in summer, melting glaciers supply the dry valleys below with water. Climate change is hitting the Tian Shan especially hard: while glaciers worldwide have shrunk by about 7% since 1961, the Tian Shan has lost more than 27% of its ice, threatening the farmers who depend on that water.
+
+## Mountain ranges in Kyrgyzstan
+**What is the main mountain range in Kyrgyzstan?** The Tian Shan. Together with the Pamir ranges in the south, it covers about 65% of the country. Almost 90% of Kyrgyzstan lies above 1,500 meters, and the average elevation is 2,750 meters.
+
+The Tian Shan is not a single ridge but a system of many ranges. These are some of the main ones, together with the Trans-Alay in the far south, which belongs to the Pamirs:
+
+<div class="table-container" markdown="1">
+
+| Range | Where | Length | Highest peak |
+|---|---|---|---|
+| Terskey Ala-Too | south of Lake Issyk-Kul | 354 km | Karakol Peak, 5,216 m |
+| Küngöy Ala-Too | north of Lake Issyk-Kul | about 280 km | Chok-Tal, 4,771 m |
+| Kyrgyz Ala-Too | above Bishkek, northern Kyrgyzstan | 454 km | Semenov-Tian-Shansky Peak, 4,895 m |
+| Fergana Range | between the Fergana Valley and the inner Tian Shan | 206 km | 4,893 m |
+| Kakshaal Too | on the Chinese border | | Jengish Chokusu, 7,439 m |
+| Trans-Alay (Pamirs) | on the border with Tajikistan | 250 km | Lenin Peak, 7,134 m |
+
+</div>
+
+Our expedition took place in the Terskey Ala-Too, in the mountains east of Karakol.
+
+**What are the highest mountains in Kyrgyzstan?** Jengish Chokusu (7,439 m) on the Chinese border, Lenin Peak (7,134 m) on the border with Tajikistan, and Khan Tengri (7,010 m) where Kyrgyzstan, Kazakhstan, and China meet. Without its thick cap of ice, Khan Tengri would be 6,995 meters high.
 
 ## Tian Shan photo gallery
 

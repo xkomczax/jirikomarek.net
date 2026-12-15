@@ -15,3 +15,5 @@ During my visit to Kings Canyon National Park, I took some stunning photographs 
     {% include image-gallery.html folder="/img/kings-canyon-national-park-photos" %}
     </article>
 </div>
+
+More from the Sierra Nevada: the [High Sierra Trail in Sequoia National Park](/sequoia-national-park-high-sierra-trail/) and [Yosemite Valley](/yosemite-valley/).

@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "GoldenDict-ng: offline česko-anglický slovník zdarma"
 description: "Jak nainstalovat slovník GoldenDict-ng na Linux, Windows a macOS, kde stáhnout česko-anglický slovník, jak přidat Wikislovník a zapnout výslovnost."
 category: Linux

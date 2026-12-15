@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "Hugin: jak spojit fotky do panoramatu zdarma (návod)"
 description: "Návod na Hugin, program zdarma pro Windows, macOS i Linux, který automaticky spojí fotky do panoramatu. Focení, zarovnání, ořez i ruční kontrolní body."
 category: Linux, Grafika

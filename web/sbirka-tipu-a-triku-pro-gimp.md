@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "GIMP 3 návod: export do JPG, převod do CMYK, bělení zubů a další tipy"
 description: "Jak v editoru GIMP 3 uložit obrázek jako JPG, odstranit pozadí, převést RGB do CMYK pro tisk, vybělit zuby a odstranit fialové okraje."
 category: Linux

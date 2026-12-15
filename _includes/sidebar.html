@@ -1,6 +1,6 @@
 <aside class="sidebar">
 
-  {% if page.id %}
+  {% if page.layout == "post" %}
   <div class="widget widget-recent">
     <h3 class="widget-title">Recent posts</h3>
     {% for post in site.posts limit:4 %}
@@ -21,6 +21,23 @@
     {% endfor %}
   </div>
   {% else %}
+  {% endif %}
+
+  {% if page.layout == "post" %}
+  {% assign guides = site.pages | where_exp: "p", "p.path contains 'photo-wiki/'" | where_exp: "p", "p.date" | where_exp: "p", "p.url != page.url" | sort: "date" | reverse %}
+  <div class="widget widget-recent">
+    <h3 class="widget-title">Photo guides</h3>
+    {% for guide in guides limit:4 %}
+    <div class="recent-posts">
+      <div class="recent-header">
+        <a class="recent-image" href="{{ guide.url | relative_url }}" aria-label="{{ guide.title | escape }}" style="background-image: url({{ guide.image | replace: '.webp', '-700w.webp' | relative_url }})"></a>
+      </div>
+      <div class="recent-content">
+        <h6 class="recent-title"><a href="{{ guide.url | relative_url }}">{{ guide.title }}</a></h6>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
   {% endif %}
 
   <div class="widget widget-social">

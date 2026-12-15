@@ -1,5 +1,11 @@
 ---
 layout: post
+lang: cs
+alternates:
+- lang: en
+  url: /web/how-to-play-agar-io-skins-controls-description/
+- lang: cs
+  url: /web/jak-hrat-agar-io-online-ovladani-skiny/
 title: "Jak hrát Agar.io (agario): ovládání, skiny a herní módy (2026)"
 description: "Jak hrát Agar.io (agario) v roce 2026: ovládání (mezerník rozdělí buňku, W vystřelí hmotu), skiny, herní módy a tipy pro online hru, ve které žerete agar a menší soupeře."
 category: Linux

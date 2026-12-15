@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "OpenTTD (Open Transport Tycoon Deluxe): recenze a stažení zdarma"
 description: "OpenTTD je svobodný nástupce hry Transport Tycoon Deluxe. Co umí oproti originálu, jak jej zdarma stáhnout, zapnout češtinu, přidat mody a hrát po síti."
 category: Linux

@@ -1,5 +1,10 @@
 ---
 layout: post
+alternates:
+- lang: en
+  url: /web/how-to-play-agar-io-skins-controls-description/
+- lang: cs
+  url: /web/jak-hrat-agar-io-online-ovladani-skiny/
 title: "How to play Agar.io: controls, skins, and game modes (2026)"
 description: "How to play Agar.io in 2026: controls (split with Space, eject mass with W), skins, game modes, and tips for the classic browser game from 2015."
 category: Linux

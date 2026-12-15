@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: Jak na instalaci Windows 7 do VirtualBoxu
 description: "Jak nainstalovat Windows 7 do VirtualBoxu: řešení chybějícího ovladače CD/DVD, Guest Additions, sdílené složky a chyba VT-x is disabled in the BIOS."
 category: Linux

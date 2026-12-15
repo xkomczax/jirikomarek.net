@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "Mapy zdarma do Garminu (OpenStreetMap) a geocaching na Garmin Oregon"
 description: "Jak nahrát mapy OpenStreetMap zdarma do GPS navigace Garmin (gmapsupp.img) a jak stáhnout kešky přes GeoGet do Garmin Oregon 650."
 category: GPS

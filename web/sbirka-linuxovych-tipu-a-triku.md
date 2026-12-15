@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "Linux tipy a triky: užitečné příkazy pro Debian a Ubuntu"
 description: "Praktické linuxové příkazy pro Debian a Ubuntu: nefunkční DNS, hledání balíčků, uvolnění místa, hromadné přejmenování, nahrazování textu a mod_rewrite."
 category: Linux

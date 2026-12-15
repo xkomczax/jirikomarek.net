@@ -1,0 +1,35 @@
+---
+layout: default
+title: "Photography guides: landscape, night, and drone photography"
+description: "Practical photography guides by Jiri Komarek: lenses for landscapes, the Yosemite moonbow, swirly bokeh with the Helios-44M, and DJI raw files in Capture One."
+---
+{% assign guides = site.pages | where_exp: "p", "p.path contains 'photo-wiki/'" | where_exp: "p", "p.date" | sort: "date" | reverse %}
+<div class="container">
+	<div class="row">
+		<div class="col col-12 col-t-8">
+			<h1>Photography guides</h1>
+			<div class="row">
+			{% for guide in guides %}
+				<article class="article col col-12 col-t-6">
+					<div class="article-box">
+						<div class="article-head">
+							<a href="{{ guide.url | relative_url }}" style="background-image: url({{ guide.image | replace: '.webp', '-700w.webp' | relative_url }})" class="article-image" aria-label="{{ guide.title | escape }}">
+								<img src="{{ guide.image | replace: '.webp', '-700w.webp' | relative_url }}" alt="{{ guide.title | escape }}" loading="lazy">
+							</a>
+						</div>
+						<div class="article-content">
+							<h2 class="article-title">
+								<a href="{{ guide.url | relative_url }}">{{ guide.title }}</a>
+							</h2>
+							<p class="article-excerpt">{{ guide.description | truncate: 135 }}</p>
+						</div>
+					</div>
+				</article>
+			{% endfor %}
+			</div>
+		</div>
+		<div class="col col-12 col-t-4">
+			{% include sidebar.html %}
+		</div>
+	</div>
+</div>

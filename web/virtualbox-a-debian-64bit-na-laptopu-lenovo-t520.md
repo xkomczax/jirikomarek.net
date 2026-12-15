@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: cs
 title: "VirtualBox v Debianu: instalace, Guest Additions a sdílené složky"
 description: "Návod na VirtualBox 7 v Debianu: instalace z repozitáře Oracle, Extension Pack, Guest Additions, sdílené složky a povolení VT-x v BIOSu."
 category: Linux
