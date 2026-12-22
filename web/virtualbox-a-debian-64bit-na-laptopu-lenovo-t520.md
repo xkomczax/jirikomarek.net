@@ -5,7 +5,6 @@ title: "VirtualBox v Debianu: instalace, Guest Additions a sdílené složky"
 description: "Návod na VirtualBox 7 v Debianu: instalace z repozitáře Oracle, Extension Pack, Guest Additions, sdílené složky a povolení VT-x v BIOSu."
 category: Linux
 published: true
-redirect_from: /web/VirtualBox_a_Debian_64bit_na_laptopu_Lenovo_T520/
 ---
 
 Tento článek popisuje instalaci VirtualBoxu na počítači s Debianem (hostitel) a spuštění Debianu ve virtuálním počítači (host). Zajímá-li vás instalace Windows 7 do virtuálního počítače, [přejděte na daný článek](/web/virtualbox-a-windows-7/).

@@ -5,7 +5,6 @@ title: "Hugin: jak spojit fotky do panoramatu zdarma (návod)"
 description: "Návod na Hugin, program zdarma pro Windows, macOS i Linux, který automaticky spojí fotky do panoramatu. Focení, zarovnání, ořez i ruční kontrolní body."
 category: Linux, Grafika
 published: true
-redirect_from: /web/Hugin_a_automatické_spojování_kontrolních_bodů
 ---
 
 [Hugin](https://hugin.sourceforge.io/) je svobodný program, pomocí kterého můžete ze série fotek vytvořit jednu velkou. Společné body na fotkách dnes hledá automaticky, takže jednoduché panorama zvládnete na pár kliknutí. Na ukázky panoramat se můžete podívat v mé [fotogalerii](/).

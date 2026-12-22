@@ -16,20 +16,8 @@ author-avatar: jiri-komarek-avatar.webp
 #-------------------------------
 # Contact links
 facebook:  https://www.facebook.com/JiriKomarek.net # Add your Facebook handle
-#twitter:   https://twitter.com/JiriKomarek_net # Add your Facebook handle
 instagram: https://www.instagram.com/JiriKomarekPhotography # Add your Facebook handle
 linkedin:  https://www.linkedin.com/in/jiri-komarek/ # Add your LinkedIn handle
-#500px:     https://500px.com/jirikomarek_net
-
-
-#-------------------------------
-# Comment Section (Disqus)
-# disqus-identifier: mr-brown # Add your shortname for Disqus Comment. For example mr-brown
-
-
-#-------------------------------
-# Instagram Feed
-instafeed: false # To enable the instafeed, use the value true. To turn off use the value false.
 
 
 #-------------------------------

@@ -5,7 +5,6 @@ title: "Jak rozbalit tar.gz, zip, rar a 7z v Linuxu"
 description: "Jak v Linuxu rozbalit a vytvořit archivy tar.gz, tar.xz, zip, rar a 7z z příkazové řádky. Příkazy tar, unzip, unrar a 7z s příklady."
 category: Linux
 published: true
-redirect_from: /web/Archivy_a_jejich_extrahování_v_Linuxu/
 ---
 
 Přehled příkazů, kterými v Linuxu rozbalíte nejběžnější archivy. Instalační příkazy platí pro Debian, Ubuntu a odvozené distribuce.

@@ -10,10 +10,8 @@ title: "Jak hrát Agar.io (agario): ovládání, skiny a herní módy (2026)"
 description: "Jak hrát Agar.io (agario) v roce 2026: ovládání (mezerník rozdělí buňku, W vystřelí hmotu), skiny, herní módy a tipy pro online hru, ve které žerete agar a menší soupeře."
 category: Linux
 published: true
-redirect_from: 
+redirect_from:
 - /web/Agar.io/
-- /web/Widelands_-_malí_kolonizátoři_opět_dobývají_svět/
-- /web/widelands-mali-kolonizatori-opet-dobyvaji-svet/
 ---
 [Agar.io](https://agar.io/) (často psáno také agario) je webová hra, ve které jezdíte se svou buňkou po hrací ploše, požíráte agar a menší soupeře a snažíte se vyhnout virům a větším soupeřům. Hru vytvořil brazilský vývojář Matheus Valadares a spustil ji 28. dubna 2015. Vydává ji společnost Miniclip a kromě prohlížeče je dostupná i jako mobilní aplikace pro iOS a Android. Ani po více než deseti letech hra nezanikla a tento návod popisuje, jak Agar.io hrát, jak funguje ovládání, skiny a herní módy.
 

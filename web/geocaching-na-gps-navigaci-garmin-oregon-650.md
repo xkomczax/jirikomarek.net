@@ -5,7 +5,6 @@ title: "Mapy zdarma do Garminu (OpenStreetMap) a geocaching na Garmin Oregon"
 description: "Jak nahrát mapy OpenStreetMap zdarma do GPS navigace Garmin (gmapsupp.img) a jak stáhnout kešky přes GeoGet do Garmin Oregon 650."
 category: GPS
 published: true
-redirect_from: /web/Geocaching_na_GPS_navigaci_Garmin_Oregon_650/
 ---
 
 Outdoorová GPS navigace Garmin Oregon 650 se už neprodává, stále ale poslouží výborně. Návod ukazuje, jak do ní zdarma nahrát mapy a jak do ní dostat kešky pro geocaching. Postup je podobný i u dalších turistických navigací Garmin s podporou vlastních map.

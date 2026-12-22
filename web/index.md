@@ -4,20 +4,6 @@ title: Photography and Tech Tips & Tricks
 description: Tips and tricks for photography, how-tos for image editing, and other technical articles.
 category: Linux
 published: true
-redirect_from:
-- /web/Sbírka_tipů_a_triků_pro_OpenStreetMap/
-- /web/sbirka-tipu-a-triku-pro-openstreetmap/
-- /web/diktafon-rca-vr530r-voc-soubory-a-linux/
-- /web/Diktafon_RCA_VR530R,_VOC_soubory_a_Linux/
-- /web/gps-logger-bt-q1000x-openstreetmap-a-linux/
-- /web/GPS_logger_BT-Q1000X,_OpenStreetMap_a_Linux/
-- /web/konfiguracni-soubory-pro-piwik-a-piwigo/
-- /web/Konfigurační_soubory_pro_Piwik_a_Piwigo/
-- /web/instalace-mediawiki/
-- /web/Instalace_MediaWiki/
-- /web/sbirka-tipu-a-triku-pro-firefox/
-- Sbírka_tipů_a_triků_pro_Firefox⁄Iceweasel
-- /web/Sbírka_tipů_a_triků_pro_Firefox/
 ---
 
 ## Photography Tips & Tricks

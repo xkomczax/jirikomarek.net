@@ -5,10 +5,6 @@ title: "Jak v Linuxu rozdělit, spojit, zmenšit a otočit PDF + převod JPG do 
 description: "Rozdělit PDF, spojit PDF, zmenšit PDF nebo převést JPG do PDF v Linuxu zdarma a offline. Hotové příkazy qpdf, pdfunite, Ghostscript a img2pdf + PDFsam."
 category: Linux
 published: true
-redirect_from: 
-- /web/Manipulace_s_PDF_soubory_v_Linuxu/
-- /web/Malé_prográmky_v_Linuxu/
-- /web/male-programky-v-linuxu/
 ---
 
 Potřebujete rozdělit PDF na jednotlivé stránky, spojit několik souborů do jednoho, zmenšit jeho velikost nebo otočit naskenovanou stránku? V Linuxu to zvládnete jedním příkazem, zdarma a bez nahrávání dokumentů na cizí server, což se hodí zejména u smluv, faktur a dalších citlivých souborů.

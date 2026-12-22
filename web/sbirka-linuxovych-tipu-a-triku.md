@@ -5,10 +5,6 @@ title: "Linux tipy a triky: užitečné příkazy pro Debian a Ubuntu"
 description: "Praktické linuxové příkazy pro Debian a Ubuntu: nefunkční DNS, hledání balíčků, uvolnění místa, hromadné přejmenování, nahrazování textu a mod_rewrite."
 category: Linux
 published: true
-redirect_from:
-- /web/OpenNIC_a_jeho_zprovoznění_v_Linuxu
-- /web/Pár_tipů_k_používání_programu_JAlbum
-- /web/Sbírka_linuxových_tipů_a_triků/
 ---
 
 Sbírka krátkých linuxových příkazů a řešení problémů, se kterými se můžete setkat v Debianu, Ubuntu a odvozených distribucích.

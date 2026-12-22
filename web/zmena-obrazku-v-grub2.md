@@ -5,7 +5,6 @@ title: "Jak změnit pozadí GRUB2: obrázek, barvy, themes a Grub Customizer"
 description: "Změna obrázku na pozadí zavaděče GRUB2 přes /etc/default/grub, nastavení barev nabídky, instalace GRUB themes a grafický nástroj Grub Customizer."
 category: Linux
 published: true
-redirect_from: /web/Změna_obrázku_v_GRUB2/
 ---
 
 Pokud se vám nelíbí monotónní vzhled zavaděče GRUB2, můžete jej změnit a doplnit o líbivý obrázek. Návod je psaný pro Debian a odvozené distribuce (Ubuntu, Linux Mint), odlišnosti jinde jsou uvedeny níže. Pokud váš systém používá jiný zavaděč, například systemd-boot, postup pro vás neplatí.

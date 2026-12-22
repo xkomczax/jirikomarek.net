@@ -5,9 +5,6 @@ title: "Směrodatná odchylka v Excelu a LibreOffice: vzorec, výpočet a graf"
 description: "Jak vypočítat směrodatnou odchylku v Excelu (SMODCH.VÝBĚR.S, SMODCH.P) i LibreOffice (STDEV.S, STDEV.P), kdy použít výběrovou a jak ji vložit do grafu."
 category: Linux
 published: true
-redirect_from:
-- Směrodatná_odchylka_v_Open⁄LibreOffice
-- /web/Směrodatná_odchylka_v_LibreOffice/
 ---
 
 Směrodatnou odchylku spočítáte v tabulkovém procesoru jedinou funkcí. Pro data, která jsou jen vzorkem z většího celku (nejčastější případ), použijte:

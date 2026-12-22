@@ -2,9 +2,7 @@
 layout: 	default
 redirect_from:
 - /web/Fotogalerie
-- /gallery
 - /web/Hlavní_strana
-- /img/
 ---
 <div class="container">
 	<div class="row">
@@ -28,11 +26,6 @@ redirect_from:
 							<div class="article-info">
 								<div class="article-date">
 									<span class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}{{ post.date | date: date_format }}</time></span>
-								</div>
-								<div class="article-tag">
-								{% for tag in post.tags %}
-									<a href="{{ site.baseurl }}/tags#{{tag}}" class="tag">{{ tag }}</a>
-								{% endfor %}
 								</div>
 							</div>
 							<h1 class="article-title"><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h1>
@@ -65,13 +58,6 @@ redirect_from:
 							<div class="article-info">
 								<div class="article-date">
 									<span class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}{{ post.date | date: date_format }}</time></span>
-								</div>
-								<div class="article-tag">
-								{% if post.tags.size >= 1 %}
-									{% for tag in post.tags %}
-									<a href="{{ site.baseurl }}/tags#{{tag}}" class="tag">{{ tag }}</a>
-									{% endfor %}
-								{% else %} {% endif %}
 								</div>
 							</div>
 							<h2 class="article-title">

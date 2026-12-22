@@ -50,13 +50,6 @@ layout: default
 			<div class="post-content">
 
 				<div class="post-head">
-					{% if page.tags.size >= 1 %}
-					<div class="post-tag">
-						{% for tag in page.tags %}
-						<a href="{{ site.baseurl }}/tags#{{tag}}" class="tag">{{ tag }}</a>
-						{% endfor %}
-					</div>
-					{% endif %}
 					<h1 class="post-title">{{ page.title | escape }}</h1>
 					<div class="post-info">
 						<div class="post-info-author">
@@ -129,9 +122,6 @@ layout: default
 				</div>
 
 			</div>
-			{% if site.disqus-identifier %}
-				{% include disqus-comments.html %}
-			{% endif %}
 	</article> <!-- /.post -->
 
 	<div class="col col-12 col-t-4">

@@ -5,7 +5,6 @@ title: "OpenTTD (Open Transport Tycoon Deluxe): recenze a stažení zdarma"
 description: "OpenTTD je svobodný nástupce hry Transport Tycoon Deluxe. Co umí oproti originálu, jak jej zdarma stáhnout, zapnout češtinu, přidat mody a hrát po síti."
 category: Linux
 published: true
-redirect_from: /web/Open_Transport_Tycoon_Deluxe/
 ---
 
 OpenTTD neboli Open Transport Tycoon Deluxe je svobodná (open source) předělávka legendární strategie Transport Tycoon Deluxe. Hra je stále aktivně vyvíjena, je kompletně v češtině, funguje na Windows, macOS i Linuxu a z oficiálního webu ji stáhnete zdarma. V době aktualizace tohoto článku (prosinec 2026) je poslední stabilní verzí 16.0.

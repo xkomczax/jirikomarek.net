@@ -40,29 +40,6 @@
 
 .post-head {
   padding-bottom: 30px;
-  .post-tag {
-    margin-bottom: 20px;
-    text-align: center;
-    .tag {
-      display: inline-block;
-      padding: 5px 15px;
-      margin-right: 5px;
-      font-size: 12px;
-      line-height: 18px;
-      font-weight: bold;
-      border: 1px solid $primary-color;
-      text-transform: capitalize;
-      color: $primary-color;
-      transition: $global-transition;
-      &:last-child {
-        margin-right: 0;
-      }
-      &:hover {
-        background: $primary-color;
-        color: $white;
-      }
-    }
-  }
   .post-title {
     font-size: 28px;
     text-align: center;

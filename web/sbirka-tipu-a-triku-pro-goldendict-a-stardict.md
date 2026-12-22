@@ -5,7 +5,6 @@ title: "GoldenDict-ng: offline česko-anglický slovník zdarma"
 description: "Jak nainstalovat slovník GoldenDict-ng na Linux, Windows a macOS, kde stáhnout česko-anglický slovník, jak přidat Wikislovník a zapnout výslovnost."
 category: Linux
 published: true
-redirect_from: /web/Sbírka_tipů_a_triků_pro_GoldenDict_a_StarDict/
 ---
 
 GoldenDict je svobodný slovníkový program, který po stažení slovníků funguje i bez připojení k internetu. Původní verze se již prakticky nevyvíjí, jejím aktivním pokračovatelem je [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng), dostupný zdarma pro Linux, Windows a macOS.

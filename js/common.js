@@ -54,20 +54,9 @@ $(function() {
 
   /* =======================
   // Reveal Image
-  // Preloader hides on the native window "load" event instead of waiting
-  // for every image on the page to be force-downloaded; reveal-in is
-  // driven by IntersectionObserver so it doesn't depend on jQuery or on
+  // reveal-in is driven by IntersectionObserver so it doesn't depend on jQuery or on
   // images that haven't scrolled into view yet.
   ======================= */
-  window.addEventListener('load', function () {
-    setTimeout(function () {
-      var preloader = document.querySelector('.preloader');
-      if (preloader) {
-        preloader.classList.add('hide');
-      }
-    }, 200);
-  });
-
   (function () {
     var revealSelector = '.article-box, .post-image-box, .page-image-box, .post-body img, .page-body img, .recent-header';
     var revealEls = document.querySelectorAll(revealSelector);
@@ -94,14 +83,6 @@ $(function() {
 
 
   /* =======================
-  // Responsive Videos
-  ======================= */
-  $(".post-content, .page-content").fitVids({
-    customSelector: ['iframe[src*="ted.com"]']
-  });
-
-
-  /* =======================
   // Scroll Top Button
   ======================= */
   $(".top").click(function () {
@@ -109,16 +90,6 @@ $(function() {
       .stop()
       .animate({ scrollTop: 0 }, "slow", "swing");
   });
-
-  /* =======================
-  // Lightbox options
-  ======================= */
-  if (typeof lightbox !== 'undefined') {
-    lightbox.option({
-      'wrapAround': true,
-      'showImageNumberLabel': false
-    });
-  }
 
   /* =======================
   // Simple Jekyll Search

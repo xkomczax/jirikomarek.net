@@ -62,18 +62,6 @@
       </li>
       {% else %} {% endif %}
 
-      {% if site.500px %}
-      <li class="social-profiles-item">
-        <a href="{{ site.500px }}" class="social-profiles-link" aria-label="See my photos on 500px"><i class="ion ion-md-aperture"></i></a>
-      </li>
-      {% else %} {% endif %}
-
-      {% if site.twitter %}
-     <li class="social-profiles-item">
-       <a href="{{ site.twitter }}" class="social-profiles-link" aria-label="Follow me on Twitter"><i class="ion ion-logo-twitter"></i></a>
-     </li>
-     {% else %} {% endif %}
-
     </ul>
   </div>
 
@@ -92,19 +80,4 @@
       </div>
     </form>
   </div>
-
-<!---
-  <div class="widget widget-tags">
-    <h3 class="widget-title">Tag cloud</h3>
-    {% capture site_tags %}{% for tag in site.tags %}{{ tag | first }}{% unless forloop.last %},{% endunless %}{% endfor %}{%
-    endcapture %} {% assign tag_words = site_tags | split:',' | sort %}
-    <ul class="tag-list list-reset">
-    {% for item in (0..site.tags.size) %}{% unless forloop.last %}
-      {% capture this_word %}{{ tag_words[item] | strip_newlines }}{% endcapture %}
-        <li class="tag-item"><a href="{{ site.baseurl }}/tags#{{ this_word | cgi_escape }}" class="tag">{{ this_word }}</a></li>
-      {% endunless %}
-    {% endfor %}
-    </ul>
-  </div>
--->
 </aside> <!-- /.sidebar -->

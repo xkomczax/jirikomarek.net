@@ -5,9 +5,6 @@ title: "Tipy pro LibreOffice: nezlomitelná mezera, číslování stránek, obsa
 description: "Jak v LibreOffice vložit nezlomitelnou mezeru, číslovat stránky až od určité strany, přidat vlastní nadpis do obsahu, ukotvit řádky v Calcu a další tipy."
 category: Linux
 published: true
-redirect_from:
-- /web/Sbírka_tipů_a_triků_pro_Open⁄LibreOffice
-- /web/Sbírka_tipů_a_triků_pro_LibreOffice/
 ---
 
 Krátké návody pro LibreOffice Writer a Calc. Názvy nabídek odpovídají současné české verzi, v závorkách jsou anglické ekvivalenty. V Apache OpenOffice je většina postupů podobná, nabídky se ale mohou jmenovat jinak.

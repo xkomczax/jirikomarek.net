@@ -5,7 +5,6 @@ title: "GIMP 3 návod: export do JPG, převod do CMYK, bělení zubů a další 
 description: "Jak v editoru GIMP 3 uložit obrázek jako JPG, odstranit pozadí, převést RGB do CMYK pro tisk, vybělit zuby a odstranit fialové okraje."
 category: Linux
 published: true
-redirect_from: /web/Sbírka_tipů_a_triků_pro_GIMP/
 ---
 
 [GIMP](https://www.gimp.org/) je svobodný grafický program, který je zdarma a legálně dostupný pro Windows, macOS, Linux a další unixové operační systémy. Existuje pro něj obsáhlá dokumentace, tutoriály a samozřejmě i FAQ neboli často kladené otázky. Následující tipy platí pro GIMP 3.
