@@ -1,19 +1,58 @@
 ---
 layout:   post
-title:    "Swiss Alps: hiking in the Bernese Oberland around Lenk im Simmental"
-description: Photos from hiking in the Swiss Alps around Lenk im Simmental in the Bernese Oberland, below the Plaine Morte glacier - dramatic weather, pure mountain lakes, peaks, flowers, and beautiful views.
+title:    "Flueseeli and Siebenbrunnen: Swiss Alps hikes from Lenk"
+description: "Two hikes from Lenk in the Bernese Oberland: past the Siebenbrunnen springs to the half-frozen Flueseeli lake, and over the gypsum craters of Stübleni."
 date:     2021-06-25 12:00:00 +0000
 image:    /img/previews/swiss-alps-bernese-oberland-2021.webp
 ---
 
-This June, for the very first time, I got an opportunity to explore the western part of the Swiss Alps. Apart from various activities in Lenk im Simmental, I took off for two big hikes.
+It was the end of June, and up in the mountains, winter was only just letting go. Snow still filled the hollows, flowers were already blooming right next to it, and the weather changed its mind several times a day. It was my first time in this part of the Bernese Oberland, and from Lenk im Simmental, our group set out on two big hikes: one to a landscape full of craters, the other to a lake that was still half frozen.
 
-## Climb to the Stübleni peak
-Together with friends, we started this one-day journey down in Lenk. First, we climbed almost 1000 meters up to the Betelberg/Leiterli hill while watching people going up by cable car.
+## Stübleni: a ridge full of craters
+We started on foot right in Lenk and climbed almost 1,000 meters to Leiterli, on the Betelberg, while the cable car carried other people up over our heads.
 
-We didn't spend much time there and continued directly to the Stübleni peak, where a terrain map shows many small crater-like holes in the ground. The map was correct: the entire area between the Stübleni and Trütlisberg peaks has a deeply furrowed structure - probably caused by erosion, glacier movement, and the harsh alpine climate - with only a narrow path wandering in the middle. It was a photographers' dream spot: flower beds in the foreground, midground dotted with these depressions, and many beautiful mountains in the background - including Giferspitz, Niesehorn, Wildhorn, and many others.
+<a href="/img/swiss-alps-bernese-oberland-2021-stubleni/swiss-alps-bernese-oberland-2021-07.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-stubleni/swiss-alps-bernese-oberland-2021-07.webp" alt="Flower-dotted ridge with snow patches and glacier-topped peaks seen from Stübleni" loading="lazy"></a>
 
-The only thing that ruined this perfect day was the storm that hit us on the way down.
+We didn't stay long, because I was curious about what comes next. On the map, the area around Stübleni is dotted with small holes, as if something had been bombarding it. The map was right. This is the Gryden, a landscape of gypsum: water slowly dissolves the soft, pale rock, the ground sinks, and one crater opens next to another. Only a narrow path winds between them.
+
+<a href="/img/swiss-alps-bernese-oberland-2021-stubleni/swiss-alps-bernese-oberland-2021-43.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-stubleni/swiss-alps-bernese-oberland-2021-43.webp" alt="Gypsum craters filled with snow in the Gryden area near Stübleni, Bernese Oberland" loading="lazy"></a>
+
+For a photographer, it was a dream: flowers at my feet, craters and patches of snow behind them, and a whole row of mountains on the horizon, with Giferspitz, Niesehorn, and Wildhorn among them.
+
+The clouds had been getting darker all along, and on the way down, the storm caught us. We hid under the trees and waited. Where we stood, it was barely raining. Everywhere else, it was pouring.
+
+Two days later, the sky over Lenk made up for it. The clouds tore open just before sunset, and for a few minutes, the mountain wall above the valley glowed.
+
+<a href="/img/swiss-alps-bernese-oberland-2021-simmental/swiss-alps-bernese-oberland-2021-17.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-simmental/swiss-alps-bernese-oberland-2021-17.webp" alt="Evening sun on a snow-streaked mountain wall wrapped in clouds above Lenk, Bernese Oberland" loading="lazy"></a>
+
+## Siebenbrunnen: where the Simme begins
+The second hike started at the last parking lot in the valley, by the Simmenfälle waterfalls. The first part was easy: a gentle climb along the Simme, a cool shower in the spray of the falls, and a few farms with grazing cattle. Then we came to Siebenbrunnen, the "seven springs" (Sibe Brünne, as the locals call them), where the river is born. It doesn't start as a trickle. It bursts straight out of the rock, meters wide and already roaring.
+
+<a href="/img/swiss-alps-bernese-oberland-2021-flueseeli/swiss-alps-bernese-oberland-2021-47.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-flueseeli/swiss-alps-bernese-oberland-2021-47.webp" alt="Siebenbrunnen springs bursting out of the rock near Lenk, the source of the Simme" loading="lazy"></a>
+
+## The climb to Flueseeli
+From there, the trail stops being gentle. It gains more than 650 meters in just two kilometers, and in the steepest places, there are wire ropes to hold on to. It was a demanding climb, for some of us more than for others, so we took it slowly and helped each other all the way up.
+
+Every stop had its reward. The valley kept sinking deeper below us, until all of the Simmental lay at our feet.
+
+<a href="/img/swiss-alps-bernese-oberland-2021-simmental/swiss-alps-bernese-oberland-2021-44.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-simmental/swiss-alps-bernese-oberland-2021-44.webp" alt="View over the green Simmental valley from a rocky outcrop on the climb to Flueseeli, Switzerland" loading="lazy"></a>
+
+At the top, at 2,045 meters, Flueseeli was waiting: a small turquoise lake under slopes of dark scree, with ice still floating on the water at the end of June. We spent the night right next to it, in the Fluhseehütte, a simple mountain hut without a warden.
+
+## Morning at the lake
+In the morning, I stepped outside, and everything had changed. The gray was gone. The sun was climbing over the ridges, the sky was blue, and the mountains stood upside down in the dark water between the ice floes.
+
+<a href="/img/swiss-alps-bernese-oberland-2021-flueseeli/swiss-alps-bernese-oberland-2021-30.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-flueseeli/swiss-alps-bernese-oberland-2021-30.webp" alt="Partly frozen Flueseeli lake reflecting clouds and sunlit peaks, Swiss Alps" loading="lazy"></a>
+
+I couldn't put the camera down. Above us lay the glacier of Plaine Morte, the "dead plain," but there was nothing dead about the slopes below it. Water was running everywhere, over ledges, down gullies, and between the snowfields, and the low sun lit up one waterfall after another.
+
+<a href="/img/swiss-alps-bernese-oberland-2021-flueseeli/swiss-alps-bernese-oberland-2021-46.webp" data-lightbox="story"><img src="/img/swiss-alps-bernese-oberland-2021-flueseeli/swiss-alps-bernese-oberland-2021-46.webp" alt="Waterfall leaping over dark rock ledges in the morning sun near Flueseeli, Bernese Oberland" loading="lazy"></a>
+
+By the time we were back at Siebenbrunnen, the clouds had closed in again. The mountains had given us just one clear morning, and we had been in exactly the right place for it.
+
+## Swiss Alps photo gallery
+
+### Stübleni
 
 <div class="row">
     <article class="article col col-12 col-t-12">
@@ -21,10 +60,7 @@ The only thing that ruined this perfect day was the storm that hit us on the way
     </article>
 </div>
 
-## Expedition to the edge of the Simmental valley
-This journey started where the Simmental valley ends: at the last parking lot. Only an off-road car or your own feet can take you further. The first half of the hike was easy: a mild ascent on a smooth path next to the artificial stream bed of the Simmer river, a shower in the water spray near Simmenfälle falls (handy on a hot day before the ascent), passing a few farms with grazing cattle, and finally arriving near the massive spring *Siebenbrunnen* (German for Seven Springs). The river, dozens of meters wide, flows directly from the rock here.
-
-From this point, the hike becomes more demanding as the ascent becomes almost vertical. Fortunately, the path is occasionally equipped with chains (so-called "*via ferrata*" or "*Klettersteig*" as they call it in the German-speaking Alps). The altitude difference between Siebenbrunnen and our final destination is more than 650 meters in two kilometers (total altitude difference is about 1000 meters). The views are breathtaking during the hike, but the most beautiful outlook is waiting for us on the top plain.
+### Lenk and the Simmental
 
 <div class="row">
     <article class="article col col-12 col-t-12">
@@ -32,8 +68,7 @@ From this point, the hike becomes more demanding as the ascent becomes almost ve
     </article>
 </div>
 
-### Flueseeli lake
-We spent the night in the Fluhseehütte - an alpine hut named after the nearby Fluhsee/Flueseeli lake. At the end of June, it was still partly covered by ice floes. The water streamed everywhere: the entire area is irrigated by the vast glacier of the *Plaine Morte* (Dead Plain in French). The after-the-rain evening and the following morning provided many unforgettable views of hillside pastures, nearby mountains, infinite water streams & waterfalls, and the entire Simmental valley.
+### Flueseeli and the way down
 
 <div class="row">
     <article class="article col col-12 col-t-12">
