@@ -5,11 +5,6 @@ description: "A two-week trekking expedition in the Tian Shan, Kyrgyzstan: the A
 last_modified_at: 2026-12-15 12:00:00 +0000
 date:     2019-07-20 12:00:00 +0000
 image:    /img/previews/kyrgyzstan-tian-shan-2019.webp
-redirect_from:
-- /web/Nigérie_3_-_místní_doprava
-- /web/Nigérie_2_-_cesta
-- /web/Nigérie_1_-_víza
-- /web/Jak_sehnat_ubytování_v_Nizozemsku
 ---
 I had seen big mountains before, but nothing had prepared me for the majesty of Kyrgyzstan's Tian Shan. Valleys so wide and ridges so long that distances stop making sense: a slope that looks like an hour's walk takes the whole afternoon, and a peak you hoped to reach by evening is still waiting for you days later.
 

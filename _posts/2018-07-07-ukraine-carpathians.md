@@ -17,7 +17,7 @@ That first night we pitched the tent just below the summit, squeezed in between 
 <a href="/img/ukrainian-carpathians-2018/ukrainian-carpathians-2018-02.webp" data-lightbox="story"><img src="/img/ukrainian-carpathians-2018/ukrainian-carpathians-2018-02.webp" alt="Sunbeams through haze above dark treeline on the climb to Tsytska, Ukrainian Carpathians" loading="lazy"></a>
 
 ## Summer, in theory
-It was the beginning of July, and the weather hadn't been told. Rain came and went for most of the week, the wind on the ridge never really stopped, and the cold got into everything. We wore every layer we had and still wished we had packed more. My girlfriend hadn't brought a scarf, so she hiked the ridge with a kitchen towel wrapped around her neck.
+It was the beginning of July, and the weather hadn't been told. Rain came and went for most of the week, the wind on the ridge never really stopped, and the cold got into everything. We wore every layer we had and still wished we had packed more. There were two of us and only one scarf, so one of us hiked the ridge with a kitchen towel wrapped around the neck.
 
 The alarm went off at 4:20 the next morning, mist filled the valleys below us, and we ate breakfast on a summit under a wooden cross. The Borzhava ridge is one long, bald *polonina*, a treeless mountain meadow, and early July is blueberry season. Whole families were out on the slopes with combs and buckets, sometimes with a truck waiting on the dirt road to haul it all down. The highest point of our route was Velykyi Verkh, at 1,598 meters.
 
