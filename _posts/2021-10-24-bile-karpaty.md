@@ -1,7 +1,7 @@
 ---
 layout:   post
-title:    "White Carpathians (Bílé Karpaty) in autumn, by day and night"
-description: "Autumn in the White Carpathians (Bílé Karpaty) on the Czech-Slovak border: old oaks in the moonlight, silent meadows, and a sunrise over rounded hills."
+title:    "White Carpathians (Bílé Karpaty): autumn and night photography"
+description: "Autumn and night photography from the White Carpathians (Bílé Karpaty) on the Czech-Slovak border: old oaks in the moonlight, silent meadows, and frost."
 date:     2021-10-24 12:00:00 +0000
 image:    /img/previews/bile-karpaty-2021.webp
 ---
@@ -13,7 +13,7 @@ Rounded hills, wide meadows, and a lonely oak here and there: I thought I knew B
 We set out from the Javořina saddle with nothing but a direction in our heads: southwest, along the hills, and we'd see where they would take us. At other times of the year, you'd share these paths with other hikers. Now the meadows lay empty in front of us, one after another, and with every hill we crossed, the rest of the world felt a little further away.
 
 ## When the moon came up
-The night never got truly dark. The moon rose over the meadows and poured so much light on them that every tree had its own long shadow in the grass. We could see everything, and yet nothing looked the way we knew it. Through the camera, it all changed once more: what our eyes saw in silver, a few seconds of open shutter turned back into gold, with stars shining above the autumn leaves.
+The night never got truly dark. The moon rose over the meadows, and the moonlight was so bright that every tree had its own long shadow in the grass. We could see everything, and yet nothing looked the way we knew it. Through the camera, it all changed once more: what our eyes saw in silver, a few seconds of open shutter turned back into gold, with stars shining above the autumn leaves.
 
 <a href="/img/bile-karpaty-2021/bile-karpaty-2021-19.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-19.webp" alt="Golden autumn tree in the moonlight on a meadow in the White Carpathians, Czechia" loading="lazy"></a>
 
@@ -36,7 +36,7 @@ It didn't last. By noon, heavy clouds had rolled in and the hills turned dark an
 <a href="/img/bile-karpaty-2021/bile-karpaty-2021-17.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-17.webp" alt="Sunlit autumn ridge beneath dark stormy clouds, White Carpathians, Czech Republic" loading="lazy"></a>
 
 ## Čertoryje, where the old oaks keep watch
-The evening brought us to Čertoryje. In early summer, its meadows are famous for their flowers. Now the flowers were long gone, and the stage belonged to the oaks. Each of them stands alone in the grass, with all the space in the world to spread its branches, the way no tree in a forest ever can. I opened the shutter, the clouds drifted over the treetops, and there was nothing left to do but stand there and watch.
+The evening brought us to Čertoryje. In early summer, its meadows are famous for their flowers. Now the flowers were long gone, and the stage belonged to the oaks. Each of them stands alone in the grass, with all the space in the world to spread its branches, the way no tree in a forest ever can. Photographing them at night takes patience: I opened the shutter, the clouds drifted over the treetops, and there was nothing left to do but stand there and watch.
 
 <a href="/img/bile-karpaty-2021/bile-karpaty-2021-01.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-01.webp" alt="Lone oak under a starry sky in the Čertoryje nature reserve, White Carpathians, Czechia" loading="lazy"></a>
 
@@ -45,7 +45,7 @@ By morning, the meadows had turned white. Frost clung to every blade of grass, a
 <a href="/img/bile-karpaty-2021/bile-karpaty-2021-20.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-20.webp" alt="Sun rising behind an oak on a frosty autumn meadow in the White Carpathians, Czechia" loading="lazy"></a>
 
 ## What makes these meadows so special
-It looks like nature left to itself, but it's really the work of many generations. For centuries, people mowed these hills by hand and let the oaks stand, and out of that patience grew one of the richest landscapes in Central Europe, home to more than half of all Czech butterfly species. Today, the whole range is protected, and its most precious corners, such as Čertoryje, Jazevčí, and Zahrady pod Hájem, are nature reserves.
+It looks like nature left to itself, but it's really the work of many generations. For centuries, people mowed these hills by hand and let the oaks stand, and out of that patience grew one of the richest landscapes in Central Europe, home to more than half of all the butterfly species in the Czech Republic. Today, the whole range is protected, and its most precious corners, such as Čertoryje, Jazevčí, and Zahrady pod Hájem, are nature reserves.
 
 Most people come when the meadows are in bloom, and they're right to. But if you can, come back in late October, when the flowers are gone and the paths are empty, and wait for the moon.
 
