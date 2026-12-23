@@ -1,19 +1,55 @@
 ---
 layout:   post
-title:    "White Carpathians (Bílé Karpaty): night photography in autumn"
-description: Night and autumn photos from the White Carpathians (Bílé Karpaty), mountains full of lonely trees on the Czech-Slovak border.
+title:    "White Carpathians (Bílé Karpaty) in autumn, by day and night"
+description: "Autumn in the White Carpathians (Bílé Karpaty) on the Czech-Slovak border: old oaks in the moonlight, silent meadows, and a sunrise over rounded hills."
 date:     2021-10-24 12:00:00 +0000
 image:    /img/previews/bile-karpaty-2021.webp
 ---
-It has been more than six years since I first visited Bílé Karpaty (the White Carpathians), a small mountain range marking the borderline between the Czech Republic and Slovakia. This area has a unique look where woods and meadows are not strictly defined: there is a mosaic of lone trees, groves, grasslands, and forests.
+Rounded hills, wide meadows, and a lonely oak here and there: I thought I knew Bílé Karpaty, the White Carpathians on the Czech-Slovak border, by heart. Then I came in autumn for the first time, stayed until the moon rose, and found a landscape I had never met before.
 
-No wonder it is one of the richest ecosystems in Central Europe: for instance, more than half of the butterfly species of Czechia dwell there. Walking in the early morning, you meet herds of deer and mouflons; if you are lucky, you can even spot a lynx. And not to mention birds, beetles, etc.
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-13.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-13.webp" alt="Green oak and golden autumn woodland in the Dolnoněmčanské louky reserve, White Carpathians" loading="lazy"></a>
 
-For centuries, the area was continuously cultivated, and people found the balance for peaceful coexistence with nature. Today, the entire mountain range is protected as CHKO Bílé Karpaty, and many precious areas received an even stricter protection status, e.g., Čertoryje, Zahrady pod Hájem, Jazevčí, Búrová, Machová, Porážky, Dolnoněmčanské louky, Bahulské jamy, and many others.
+## Into the hills, without a plan
+We set out from the Javořina saddle with nothing but a direction in our heads: southwest, along the hills, and we'd see where they would take us. At other times of the year, you'd share these paths with other hikers. Now the meadows lay empty in front of us, one after another, and with every hill we crossed, the rest of the world felt a little further away.
 
-My last visit to Bílé Karpaty was in mid-autumn when all the deciduous trees were full of colors. The weather was heaven-like for a photographer: days full of heavy clouds, sunrises & sunsets with a well-balanced sky, and cloudless nights with enough light to take pictures without the need for external light.
+## When the moon came up
+The night never got truly dark. The moon rose over the meadows and poured so much light on them that every tree had its own long shadow in the grass. We could see everything, and yet nothing looked the way we knew it. Through the camera, it all changed once more: what our eyes saw in silver, a few seconds of open shutter turned back into gold, with stars shining above the autumn leaves.
 
-Please enjoy this new photo series from Bílé Karpaty.
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-19.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-19.webp" alt="Golden autumn tree in the moonlight on a meadow in the White Carpathians, Czechia" loading="lazy"></a>
+
+The cold crept under our jackets, but we kept stopping anyway, just to look and listen. There was nothing to hear, and that was the beauty of it: a silence so deep that, of everything we saw and felt out there, it's what has stayed with me the most.
+
+And then there were the trees whose own life ended long ago. Nobody takes them away, and for good reason: their hollow trunks and peeling bark give shelter to so many creatures that an old oak goes on giving life for decades after its last leaves have fallen. By day, you might pass one without a second look. At night, with its bare arms raised to the stars, we couldn't walk away from it.
+
+<div style="display: flex; gap: 8px; margin-bottom: 20px">
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-05.webp" data-lightbox="story" style="flex: 1 1 0; min-width: 0"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-05.webp" alt="Looking up a dead tree trunk against a starry night, White Carpathians, Czechia" loading="lazy"></a>
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-06.webp" data-lightbox="story" style="flex: 1 1 0; min-width: 0"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-06.webp" alt="Half-dead autumn tree under the stars with distant town lights, White Carpathians, Czechia" loading="lazy"></a>
+</div>
+
+## The morning gives the colors back
+At dawn, the sky began to glow behind the branches, and everything the night had kept to itself came back: the rust of the oaks, the gold of the grass, the pink in the clouds. We stood under the old trees and let the first sun warm our faces.
+
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-10.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-10.webp" alt="Old oak branches with orange leaves framing a sunrise sky, Dolnoněmčanské louky, Czechia" loading="lazy"></a>
+
+It didn't last. By noon, heavy clouds had rolled in and the hills turned dark and moody. Every now and then, the sun broke through, set a single hillside on fire, and moved on to the next one.
+
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-17.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-17.webp" alt="Sunlit autumn ridge beneath dark stormy clouds, White Carpathians, Czech Republic" loading="lazy"></a>
+
+## Čertoryje, where the old oaks keep watch
+The evening brought us to Čertoryje. In early summer, its meadows are famous for their flowers. Now the flowers were long gone, and the stage belonged to the oaks. Each of them stands alone in the grass, with all the space in the world to spread its branches, the way no tree in a forest ever can. I opened the shutter, the clouds drifted over the treetops, and there was nothing left to do but stand there and watch.
+
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-01.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-01.webp" alt="Lone oak under a starry sky in the Čertoryje nature reserve, White Carpathians, Czechia" loading="lazy"></a>
+
+By morning, the meadows had turned white. Frost clung to every blade of grass, and when the sun came up behind one of the oaks, it melted slowly, holding on the longest in the shadow of the tree.
+
+<a href="/img/bile-karpaty-2021/bile-karpaty-2021-20.webp" data-lightbox="story"><img src="/img/bile-karpaty-2021/bile-karpaty-2021-20.webp" alt="Sun rising behind an oak on a frosty autumn meadow in the White Carpathians, Czechia" loading="lazy"></a>
+
+## What makes these meadows so special
+It looks like nature left to itself, but it's really the work of many generations. For centuries, people mowed these hills by hand and let the oaks stand, and out of that patience grew one of the richest landscapes in Central Europe, home to more than half of all Czech butterfly species. Today, the whole range is protected, and its most precious corners, such as Čertoryje, Jazevčí, and Zahrady pod Hájem, are nature reserves.
+
+Most people come when the meadows are in bloom, and they're right to. But if you can, come back in late October, when the flowers are gone and the paths are empty, and wait for the moon.
+
+## White Carpathians photo gallery
 
 <div class="row">
     <article class="article col col-12 col-t-12">
